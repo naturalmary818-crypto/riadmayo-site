@@ -403,3 +403,18 @@ footer { background: #111110; color: rgba(255,255,255,0.55); padding: 5.5rem 6% 
 @media (max-width: 420px) {
   .footer-grid { grid-template-columns: 1fr; gap: 1.8rem; }
 }
+
+/* ── NAV: room for the "All Inclusive" link ──
+   Collapse to the hamburger menu below 1180px so nine items never crowd the bar,
+   and let the full-screen mobile menu tighten up / scroll on short screens. */
+.nav-mobile { gap: clamp(0.9rem, 3vh, 2rem); padding-top: 5rem; overflow-y: auto; justify-content: safe center; }
+.nav-links a { white-space: nowrap; }
+@media (min-width: 641px) and (max-width: 1500px) {
+  nav { padding-left: 2.5rem; padding-right: 2.5rem; }
+  .nav-links { gap: 1.6rem; }
+}
+@media (max-width: 1180px) {
+  .nav-links { display: none; }
+  .nav-cta { display: none; }
+  .nav-hamburger { display: flex; }
+}
