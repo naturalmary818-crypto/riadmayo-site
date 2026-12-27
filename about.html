@@ -68,7 +68,7 @@
   </style>
   <!-- Translations: hand-written, see /i18n/i18n.js -->
   <style>html.i18n-pending body{opacity:0}body{transition:opacity .15s}</style>
-  <script>(function(){try{var l=new URLSearchParams(location.search).get('lang')||localStorage.getItem('rm-lang');if(/^(ms|fr|de|es|ja)$/.test(l)){document.documentElement.classList.add('i18n-pending');setTimeout(function(){document.documentElement.classList.remove('i18n-pending')},3000)}}catch(e){}})()</script>
+  <script>(function(){try{var l=new URLSearchParams(location.search).get('lang')||localStorage.getItem('rm-lang');if(/^(ms|fr|de|es|it|nl|ja)$/.test(l)){document.documentElement.classList.add('i18n-pending');setTimeout(function(){document.documentElement.classList.remove('i18n-pending')},3000)}}catch(e){}})()</script>
   <script src="/i18n/i18n.js" defer></script>
   <!-- Search and sharing -->
   <meta name="description" content="The story of Riad Mayo: a family home in the Ourika Valley, opened to guests in 2018 by Naima Imouyarh and built on privacy, hospitality and local roots.">
@@ -120,6 +120,8 @@
         <button onclick="setLanguage('fr','FR')">Français</button>
         <button onclick="setLanguage('de','DE')">Deutsch</button>
         <button onclick="setLanguage('es','ES')">Español</button>
+        <button onclick="setLanguage('it','IT')">Italiano</button>
+        <button onclick="setLanguage('nl','NL')">Nederlands</button>
         <button onclick="setLanguage('ja','JA')">日本語</button>
       </div>
     </div>

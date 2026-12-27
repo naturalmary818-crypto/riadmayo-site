@@ -420,8 +420,8 @@ footer { background: #111110; color: rgba(255,255,255,0.55); padding: 5.5rem 6% 
 }
 
 /* Longer labels in German, French and Spanish need the hamburger menu a little sooner. */
-@media (max-width: 1270px) {
-  html:lang(de) .nav-links, html:lang(fr) .nav-links, html:lang(es) .nav-links,
-  html:lang(de) .nav-cta,   html:lang(fr) .nav-cta,   html:lang(es) .nav-cta { display: none; }
-  html:lang(de) .nav-hamburger, html:lang(fr) .nav-hamburger, html:lang(es) .nav-hamburger { display: flex; }
+@media (max-width: 1330px) {
+  html:lang(de) .nav-links, html:lang(fr) .nav-links, html:lang(es) .nav-links, html:lang(it) .nav-links, html:lang(nl) .nav-links,
+  html:lang(de) .nav-cta,   html:lang(fr) .nav-cta,   html:lang(es) .nav-cta,   html:lang(it) .nav-cta,   html:lang(nl) .nav-cta { display: none; }
+  html:lang(de) .nav-hamburger, html:lang(fr) .nav-hamburger, html:lang(es) .nav-hamburger, html:lang(it) .nav-hamburger, html:lang(nl) .nav-hamburger { display: flex; }
 }

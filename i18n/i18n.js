@@ -13,9 +13,9 @@
 (function () {
   'use strict';
 
-  var VERSION = '6';                      // bump when a .json file changes
+  var VERSION = '7';                      // bump when a .json file changes
   var STORE = 'rm-lang';
-  var LANGS = { en: 'EN', ms: 'MS', fr: 'FR', de: 'DE', es: 'ES', ja: 'JA' };
+  var LANGS = { en: 'EN', ms: 'MS', fr: 'FR', de: 'DE', es: 'ES', it: 'IT', nl: 'NL', ja: 'JA' };
   var ATTRS = ['alt', 'title', 'placeholder', 'aria-label'];
   var INLINE = ' A ABBR B BDI BR CITE CODE EM I MARK SMALL SPAN STRONG SUB SUP U WBR ';
   var SKIP = ' SCRIPT STYLE NOSCRIPT SVG TEXTAREA CANVAS VIDEO IFRAME HEAD ';
