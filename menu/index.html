@@ -7,63 +7,46 @@
 <style>
 /* Cormorant Garamond Light (same heading font as the rest of the site), embedded so the menu works offline */
 @font-face{font-family:"Cormorant Garamond";font-weight:300;font-display:swap;src:url(data:font/woff2;base64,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) format("woff2")}
-:root {
-  --paper:#ECE5D6; --ink:#2F2C24; --price:#4A4538;
-  --muted:#837C66; --rule:#C9C0AC; --head:#6E6552;
-}
+
+:root { --paper:#ECE5D6; --ink:#2F2C24; --price:#4A4538; --muted:#837C66;
+         --rule:#C9C0AC; --head:#6E6552; --olive:#6B7A45; }
 * { box-sizing:border-box; }
-body {
-  margin:0; background:var(--paper); color:var(--ink);
-  font:16px/1.55 "Helvetica Neue",Helvetica,Arial,sans-serif;
-  -webkit-font-smoothing:antialiased;
-}
+body { margin:0; background:var(--paper); color:var(--ink);
+  font:16px/1.55 "Helvetica Neue",Helvetica,Arial,sans-serif; -webkit-font-smoothing:antialiased; }
 header { text-align:center; padding:56px 20px 28px; }
 header .logo { display:block; margin:0 auto 10px; height:132px; width:auto; }
 header h1 { margin:0; font-family:"Cormorant Garamond",Georgia,"Times New Roman",serif; font-size:clamp(2.6rem,7vw,3.8rem); font-weight:300; letter-spacing:.01em; line-height:1.1; } 
 header .sub { margin:10px 0 0; color:var(--head); font-size:12px; letter-spacing:.3em; text-indent:.3em; }
 header .ord { margin:22px auto 0; max-width:520px; color:var(--muted); font-size:13px; }
-nav {
-  position:sticky; top:0; z-index:5; background:var(--paper);
-  border-bottom:1px solid var(--rule); padding:11px 14px;
-  display:flex; gap:20px; overflow-x:auto; -webkit-overflow-scrolling:touch;
-  scrollbar-width:none; justify-content:flex-start;
-}
+nav { position:sticky; top:0; z-index:5; background:var(--paper); border-bottom:1px solid var(--rule);
+  padding:11px 14px; display:flex; gap:20px; overflow-x:auto; scrollbar-width:none; }
 nav::-webkit-scrollbar { display:none; }
-nav a {
-  flex:0 0 auto; color:var(--head); text-decoration:none;
-  font-size:10.5px; letter-spacing:.2em; text-transform:uppercase; white-space:nowrap;
-}
+nav a { flex:0 0 auto; color:var(--head); text-decoration:none; font-size:10.5px;
+  letter-spacing:.2em; text-transform:uppercase; white-space:nowrap; }
 nav a:hover { color:var(--ink); }
 main { max-width:1100px; margin:0 auto; padding:0 20px 70px; }
 section { padding-top:46px; scroll-margin-top:52px; }
-h2 {
-  margin:0 0 22px; font-size:12px; font-weight:700; letter-spacing:.3em;
-  text-transform:uppercase; color:var(--head);
-  border-bottom:1px solid var(--rule); padding-bottom:9px;
-}
+h2 { margin:0 0 22px; font-size:12px; font-weight:700; letter-spacing:.3em; text-transform:uppercase;
+  color:var(--head); border-bottom:1px solid var(--rule); padding-bottom:9px; }
 .grid { display:grid; gap:30px 34px; grid-template-columns:1fr; }
 @media (min-width:620px) { .grid { grid-template-columns:1fr 1fr; } }
 @media (min-width:980px) { .grid { grid-template-columns:1fr 1fr 1fr; } }
 .card { display:flex; gap:16px; align-items:flex-start; }
-.card img, .noimg {
-  width:116px; height:116px; flex:0 0 116px; object-fit:cover; border-radius:3px;
-}
+.card img, .noimg { width:116px; height:116px; flex:0 0 116px; object-fit:cover; border-radius:3px; }
 .noimg { border:1px solid var(--rule); border-radius:3px; }
 .txt { min-width:0; }
 h3 { margin:0 0 3px; font-size:15.5px; font-weight:700; line-height:1.3; }
-.v {
-  font-size:10px; font-weight:400; color:var(--head);
-  border:1px solid var(--rule); border-radius:2px; padding:0 3px; vertical-align:1px;
-}
+.tags { white-space:nowrap; }
+.ic { width:14px; height:14px; color:var(--olive); vertical-align:-2px; margin-left:4px; }
+.ic.key { width:15px; height:15px; margin:0 1px 0 0; vertical-align:-3px; }
 .p { margin:0 0 6px; color:var(--price); font-size:14px; }
 .d { margin:0; color:var(--muted); font-size:13.5px; }
 .add { margin:6px 0 0; color:var(--muted); font-size:12px; font-style:italic; }
 .note { margin:0 0 18px; color:var(--muted); font-size:13px; font-style:italic; }
-footer {
-  border-top:1px solid var(--rule); margin-top:30px; padding:26px 20px 56px;
-  text-align:center; color:var(--muted); font-size:12px;
-}
+footer { border-top:1px solid var(--rule); margin-top:30px; padding:26px 20px 56px;
+  text-align:center; color:var(--muted); font-size:12.5px; }
 footer a { color:var(--head); }
+footer .warn { font-style:italic; font-size:12px; }
 </style>
   <!-- Search and sharing -->
   <meta name="description" content="The full menu at Riad Mayo &amp; Bungalows near Marrakech. Moroccan tajines, breakfast, salads, pizzas, pastas and Asian dishes, with produce from our own garden.">
@@ -112,99 +95,51 @@ footer a { color:var(--head); }
       <div class="grid">
         <article class="card">
           <img src="images/breakfast_riad_mayo.webp" alt="Breakfast Riad Mayo" loading="lazy" width="560" height="560">
-          <div class="txt">
-            <h3>Breakfast Riad Mayo</h3>
-            <p class="p">100 dhs</p>
-            <p class="d">The whole table. Two eggs cooked the way you like them, msemen, beghrir and batbout griddled that morning, and a bowl of belboula, the Berber grain soup. Set alongside olive oil, butter, dates, cream cheese, amlou, honey and our own olives, with mint tea and coffee poured throughout.</p>
-          </div>
+          <div class="txt"><h3>Breakfast Riad Mayo <span class="tags"><svg class="ic" viewBox="0 0 100 100" role="img" aria-label="vegetarian"><title>vegetarian</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M82 14C82 52 64 76 26 82 22 48 42 20 82 14Z"/><path d="M26 82C36 64 50 48 70 30"/></g></svg><svg class="ic" viewBox="0 0 100 100" role="img" aria-label="contains nuts"><title>contains nuts</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M50 8C70 26 76 50 66 70 60 82 40 82 34 70 24 50 30 26 50 8Z"/></g></svg></span></h3><p class="p">100 dhs</p><p class="d">The whole table. Two eggs cooked the way you like them, msemen, beghrir and batbout griddled that morning, and a bowl of belboula, the Berber grain soup. Set alongside olive oil, butter, dates, cream cheese, amlou, honey and our own olives, with mint tea and coffee poured throughout.</p></div>
         </article>
         <article class="card">
           <img src="images/muesli_cup.webp" alt="Yoghurt and Fruit Muesli Cup" loading="lazy" width="560" height="560">
-          <div class="txt">
-            <h3>Yoghurt and Fruit Muesli Cup</h3>
-            <p class="p">25 dhs</p>
-            <p class="d">Thick yoghurt layered with muesli and diced fresh fruit, scattered with raisins and puffed grains.</p>
-          </div>
+          <div class="txt"><h3>Yoghurt and Fruit Muesli Cup <span class="tags"><svg class="ic" viewBox="0 0 100 100" role="img" aria-label="vegetarian"><title>vegetarian</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M82 14C82 52 64 76 26 82 22 48 42 20 82 14Z"/><path d="M26 82C36 64 50 48 70 30"/></g></svg><svg class="ic" viewBox="0 0 100 100" role="img" aria-label="contains nuts"><title>contains nuts</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M50 8C70 26 76 50 66 70 60 82 40 82 34 70 24 50 30 26 50 8Z"/></g></svg></span></h3><p class="p">25 dhs</p><p class="d">Thick yoghurt layered with muesli and diced fresh fruit, scattered with raisins and puffed grains.</p></div>
         </article>
         <article class="card">
           <img src="images/eggs.webp" alt="Eggs Your Way" loading="lazy" width="560" height="560">
-          <div class="txt">
-            <h3>Eggs Your Way</h3>
-            <p class="p">35 dhs</p>
-            <p class="d">Fried, scrambled or folded into an omelette, cooked to order.</p>
-          </div>
+          <div class="txt"><h3>Eggs Your Way <span class="tags"><svg class="ic" viewBox="0 0 100 100" role="img" aria-label="vegetarian"><title>vegetarian</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M82 14C82 52 64 76 26 82 22 48 42 20 82 14Z"/><path d="M26 82C36 64 50 48 70 30"/></g></svg><svg class="ic" viewBox="0 0 100 100" role="img" aria-label="no gluten ingredients"><title>no gluten ingredients</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M50 90V34"/><path d="M50 48C38 48 30 40 30 26 44 26 50 34 50 48Z"/><path d="M50 48C62 48 70 40 70 26 56 26 50 34 50 48Z"/><path d="M50 70C38 70 30 62 30 48 44 48 50 56 50 70Z"/><path d="M50 70C62 70 70 62 70 48 56 48 50 56 50 70Z"/><path d="M14 92 88 12"/></g></svg></span></h3><p class="p">35 dhs</p><p class="d">Fried, scrambled or folded into an omelette, cooked to order.</p></div>
         </article>
         <article class="card">
           <img src="images/omelette.webp" alt="Tomato Feta Omelette" loading="lazy" width="560" height="560">
-          <div class="txt">
-            <h3>Tomato Feta Omelette <span class="v" title="vegetarian">V</span></h3>
-            <p class="p">45 dhs</p>
-            <p class="d">Eggs cooked flat in the pan with tomato, crumbled feta and spring onion, scattered with parsley.</p>
-          </div>
+          <div class="txt"><h3>Tomato Feta Omelette <span class="tags"><svg class="ic" viewBox="0 0 100 100" role="img" aria-label="vegetarian"><title>vegetarian</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M82 14C82 52 64 76 26 82 22 48 42 20 82 14Z"/><path d="M26 82C36 64 50 48 70 30"/></g></svg><svg class="ic" viewBox="0 0 100 100" role="img" aria-label="no gluten ingredients"><title>no gluten ingredients</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M50 90V34"/><path d="M50 48C38 48 30 40 30 26 44 26 50 34 50 48Z"/><path d="M50 48C62 48 70 40 70 26 56 26 50 34 50 48Z"/><path d="M50 70C38 70 30 62 30 48 44 48 50 56 50 70Z"/><path d="M50 70C62 70 70 62 70 48 56 48 50 56 50 70Z"/><path d="M14 92 88 12"/></g></svg></span></h3><p class="p">45 dhs</p><p class="d">Eggs cooked flat in the pan with tomato, crumbled feta and spring onion, scattered with parsley.</p></div>
         </article>
         <article class="card">
           <img src="images/berber_omelette.webp" alt="Berber Omelette" loading="lazy" width="560" height="560">
-          <div class="txt">
-            <h3>Berber Omelette <span class="v" title="vegetarian">V</span></h3>
-            <p class="p">70 dhs</p>
-            <p class="d">Eggs baked in a clay pot with tomatoes and peppers from the garden, topped with parsley. Serves three.</p>
-          </div>
+          <div class="txt"><h3>Berber Omelette <span class="tags"><svg class="ic" viewBox="0 0 100 100" role="img" aria-label="vegetarian"><title>vegetarian</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M82 14C82 52 64 76 26 82 22 48 42 20 82 14Z"/><path d="M26 82C36 64 50 48 70 30"/></g></svg><svg class="ic" viewBox="0 0 100 100" role="img" aria-label="no gluten ingredients"><title>no gluten ingredients</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M50 90V34"/><path d="M50 48C38 48 30 40 30 26 44 26 50 34 50 48Z"/><path d="M50 48C62 48 70 40 70 26 56 26 50 34 50 48Z"/><path d="M50 70C38 70 30 62 30 48 44 48 50 56 50 70Z"/><path d="M50 70C62 70 70 62 70 48 56 48 50 56 50 70Z"/><path d="M14 92 88 12"/></g></svg></span></h3><p class="p">70 dhs</p><p class="d">Eggs baked in a clay pot with tomatoes and peppers from the garden, topped with parsley. Serves three.</p></div>
         </article>
         <article class="card">
           <img src="images/msemen.webp" alt="Moroccan Flatbread" loading="lazy" width="560" height="560">
-          <div class="txt">
-            <h3>Moroccan Flatbread</h3>
-            <p class="p">10 dhs</p>
-            <p class="d">Msemen, the folded flatbread. Layered with butter and griddled to order until flaky.</p>
-          </div>
+          <div class="txt"><h3>Moroccan Flatbread <span class="tags"><svg class="ic" viewBox="0 0 100 100" role="img" aria-label="vegetarian"><title>vegetarian</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M82 14C82 52 64 76 26 82 22 48 42 20 82 14Z"/><path d="M26 82C36 64 50 48 70 30"/></g></svg></span></h3><p class="p">10 dhs</p><p class="d">Msemen, the folded flatbread. Layered with butter and griddled to order until flaky.</p></div>
         </article>
         <article class="card">
           <img src="images/beghrir.webp" alt="Beghrir" loading="lazy" width="560" height="560">
-          <div class="txt">
-            <h3>Beghrir</h3>
-            <p class="p">10 dhs</p>
-            <p class="d">The thousand hole pancake. Soft, spongy and honeycombed, served with honey and butter.</p>
-          </div>
+          <div class="txt"><h3>Beghrir <span class="tags"><svg class="ic" viewBox="0 0 100 100" role="img" aria-label="vegetarian"><title>vegetarian</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M82 14C82 52 64 76 26 82 22 48 42 20 82 14Z"/><path d="M26 82C36 64 50 48 70 30"/></g></svg></span></h3><p class="p">10 dhs</p><p class="d">The thousand hole pancake. Soft, spongy and honeycombed, served with honey and butter.</p></div>
         </article>
         <article class="card">
           <img src="images/belboula.webp" alt="Belboula Soup" loading="lazy" width="560" height="560">
-          <div class="txt">
-            <h3>Belboula Soup</h3>
-            <p class="p">15 dhs</p>
-            <p class="d">The Berber breakfast soup. Grains simmered slowly until thick and creamy, finished with a swirl of olive oil and dried herbs.</p>
-          </div>
+          <div class="txt"><h3>Belboula Soup <span class="tags"><svg class="ic" viewBox="0 0 100 100" role="img" aria-label="vegetarian"><title>vegetarian</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M82 14C82 52 64 76 26 82 22 48 42 20 82 14Z"/><path d="M26 82C36 64 50 48 70 30"/></g></svg></span></h3><p class="p">15 dhs</p><p class="d">The Berber breakfast soup. Grains simmered slowly until thick and creamy, finished with a swirl of olive oil and dried herbs.</p></div>
         </article>
         <article class="card">
           <img src="images/hercha.webp" alt="Hercha" loading="lazy" width="560" height="560">
-          <div class="txt">
-            <h3>Hercha</h3>
-            <p class="p">10 dhs</p>
-            <p class="d">Moroccan semolina bread, sandy and crisp outside, soft and crumbly within. Good with butter and honey.</p>
-          </div>
+          <div class="txt"><h3>Hercha <span class="tags"><svg class="ic" viewBox="0 0 100 100" role="img" aria-label="vegetarian"><title>vegetarian</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M82 14C82 52 64 76 26 82 22 48 42 20 82 14Z"/><path d="M26 82C36 64 50 48 70 30"/></g></svg></span></h3><p class="p">10 dhs</p><p class="d">Moroccan semolina bread, sandy and crisp outside, soft and crumbly within. Good with butter and honey.</p></div>
         </article>
         <article class="card">
           <img src="images/tomato_toast.webp" alt="Garden Tomato Toast" loading="lazy" width="560" height="560">
-          <div class="txt">
-            <h3>Garden Tomato Toast</h3>
-            <p class="p">20 dhs</p>
-            <p class="d">Toasted bread with diced tomato, crumbled feta and fresh coriander, finished with olive oil from the farm and cracked pepper.</p>
-          </div>
+          <div class="txt"><h3>Garden Tomato Toast <span class="tags"><svg class="ic" viewBox="0 0 100 100" role="img" aria-label="vegetarian"><title>vegetarian</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M82 14C82 52 64 76 26 82 22 48 42 20 82 14Z"/><path d="M26 82C36 64 50 48 70 30"/></g></svg></span></h3><p class="p">20 dhs</p><p class="d">Toasted bread with diced tomato, crumbled feta and fresh coriander, finished with olive oil from the farm and cracked pepper.</p></div>
         </article>
         <article class="card">
           <img src="images/fruit_platter.webp" alt="Fruit Platter" loading="lazy" width="560" height="560">
-          <div class="txt">
-            <h3>Fruit Platter</h3>
-            <p class="p">45 dhs</p>
-            <p class="d">Whatever is ripest that morning, cut to order and served cold.</p>
-          </div>
+          <div class="txt"><h3>Fruit Platter <span class="tags"><svg class="ic" viewBox="0 0 100 100" role="img" aria-label="vegetarian"><title>vegetarian</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M82 14C82 52 64 76 26 82 22 48 42 20 82 14Z"/><path d="M26 82C36 64 50 48 70 30"/></g></svg><svg class="ic" viewBox="0 0 100 100" role="img" aria-label="vegan"><title>vegan</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M50 92V44"/><path d="M50 48C50 28 38 16 16 16 16 38 28 50 50 48Z"/><path d="M50 62C50 44 62 32 84 32 84 54 72 64 50 62Z"/></g></svg><svg class="ic" viewBox="0 0 100 100" role="img" aria-label="no gluten ingredients"><title>no gluten ingredients</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M50 90V34"/><path d="M50 48C38 48 30 40 30 26 44 26 50 34 50 48Z"/><path d="M50 48C62 48 70 40 70 26 56 26 50 34 50 48Z"/><path d="M50 70C38 70 30 62 30 48 44 48 50 56 50 70Z"/><path d="M50 70C62 70 70 62 70 48 56 48 50 56 50 70Z"/><path d="M14 92 88 12"/></g></svg></span></h3><p class="p">45 dhs</p><p class="d">Whatever is ripest that morning, cut to order and served cold.</p></div>
         </article>
         <article class="card">
           <img src="images/breakfast_sides.webp" alt="Breakfast Sides" loading="lazy" width="560" height="560">
-          <div class="txt">
-            <h3>Breakfast Sides <span class="v" title="vegetarian">V</span></h3>
-            <p class="p">Included</p>
-            <p class="d">Served with every breakfast: olive oil, butter, honey, nut butter, cream cheese and house olives.</p>
-          </div>
+          <div class="txt"><h3>Breakfast Sides <span class="tags"><svg class="ic" viewBox="0 0 100 100" role="img" aria-label="vegetarian"><title>vegetarian</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M82 14C82 52 64 76 26 82 22 48 42 20 82 14Z"/><path d="M26 82C36 64 50 48 70 30"/></g></svg><svg class="ic" viewBox="0 0 100 100" role="img" aria-label="no gluten ingredients"><title>no gluten ingredients</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M50 90V34"/><path d="M50 48C38 48 30 40 30 26 44 26 50 34 50 48Z"/><path d="M50 48C62 48 70 40 70 26 56 26 50 34 50 48Z"/><path d="M50 70C38 70 30 62 30 48 44 48 50 56 50 70Z"/><path d="M50 70C62 70 70 62 70 48 56 48 50 56 50 70Z"/><path d="M14 92 88 12"/></g></svg><svg class="ic" viewBox="0 0 100 100" role="img" aria-label="contains nuts"><title>contains nuts</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M50 8C70 26 76 50 66 70 60 82 40 82 34 70 24 50 30 26 50 8Z"/></g></svg></span></h3><p class="p">Included</p><p class="d">Served with every breakfast: olive oil, butter, honey, nut butter, cream cheese and house olives.</p></div>
         </article>
       </div>
     </section>
@@ -213,35 +148,19 @@ footer a { color:var(--head); }
       <div class="grid">
         <article class="card">
           <img src="images/caesar_salad.webp" alt="Caesar Salad" loading="lazy" width="560" height="560">
-          <div class="txt">
-            <h3>Caesar Salad</h3>
-            <p class="p">70 dhs</p>
-            <p class="d">Romaine in our own Caesar dressing, with croutons, shaved parmesan and grilled chicken.</p>
-          </div>
+          <div class="txt"><h3>Caesar Salad</h3><p class="p">70 dhs</p><p class="d">Romaine in our own Caesar dressing, with croutons, shaved parmesan and grilled chicken.</p></div>
         </article>
         <article class="card">
           <img src="images/riad_mayo_salad.webp" alt="Riad Mayo Salad" loading="lazy" width="560" height="560">
-          <div class="txt">
-            <h3>Riad Mayo Salad <span class="v" title="vegetarian">V</span></h3>
-            <p class="p">120 dhs</p>
-            <p class="d">Roasted aubergine, cherry tomato, red and yellow pepper, broccoli, avocado and feta on garden leaves, with olives from Riad Mayo. The one we are known for.</p>
-          </div>
+          <div class="txt"><h3>Riad Mayo Salad <span class="tags"><svg class="ic" viewBox="0 0 100 100" role="img" aria-label="vegetarian"><title>vegetarian</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M82 14C82 52 64 76 26 82 22 48 42 20 82 14Z"/><path d="M26 82C36 64 50 48 70 30"/></g></svg><svg class="ic" viewBox="0 0 100 100" role="img" aria-label="no gluten ingredients"><title>no gluten ingredients</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M50 90V34"/><path d="M50 48C38 48 30 40 30 26 44 26 50 34 50 48Z"/><path d="M50 48C62 48 70 40 70 26 56 26 50 34 50 48Z"/><path d="M50 70C38 70 30 62 30 48 44 48 50 56 50 70Z"/><path d="M50 70C62 70 70 62 70 48 56 48 50 56 50 70Z"/><path d="M14 92 88 12"/></g></svg></span></h3><p class="p">120 dhs</p><p class="d">Roasted aubergine, cherry tomato, red and yellow pepper, broccoli, avocado and feta on garden leaves, with olives from Riad Mayo. The one we are known for.</p></div>
         </article>
         <article class="card">
           <img src="images/quinoa_salad.webp" alt="Quinoa Salad" loading="lazy" width="560" height="560">
-          <div class="txt">
-            <h3>Quinoa Salad <span class="v" title="vegetarian">V</span></h3>
-            <p class="p">90 dhs</p>
-            <p class="d">Quinoa tossed with cherry tomato, cucumber, red onion, corn, avocado and our own olives.</p>
-          </div>
+          <div class="txt"><h3>Quinoa Salad <span class="tags"><svg class="ic" viewBox="0 0 100 100" role="img" aria-label="vegetarian"><title>vegetarian</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M82 14C82 52 64 76 26 82 22 48 42 20 82 14Z"/><path d="M26 82C36 64 50 48 70 30"/></g></svg><svg class="ic" viewBox="0 0 100 100" role="img" aria-label="vegan"><title>vegan</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M50 92V44"/><path d="M50 48C50 28 38 16 16 16 16 38 28 50 50 48Z"/><path d="M50 62C50 44 62 32 84 32 84 54 72 64 50 62Z"/></g></svg><svg class="ic" viewBox="0 0 100 100" role="img" aria-label="no gluten ingredients"><title>no gluten ingredients</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M50 90V34"/><path d="M50 48C38 48 30 40 30 26 44 26 50 34 50 48Z"/><path d="M50 48C62 48 70 40 70 26 56 26 50 34 50 48Z"/><path d="M50 70C38 70 30 62 30 48 44 48 50 56 50 70Z"/><path d="M50 70C62 70 70 62 70 48 56 48 50 56 50 70Z"/><path d="M14 92 88 12"/></g></svg></span></h3><p class="p">90 dhs</p><p class="d">Quinoa tossed with cherry tomato, cucumber, red onion, corn, avocado and our own olives.</p></div>
         </article>
         <article class="card">
           <img src="images/nicoise.webp" alt="Nicoise Salad" loading="lazy" width="560" height="560">
-          <div class="txt">
-            <h3>Nicoise Salad</h3>
-            <p class="p">90 dhs</p>
-            <p class="d">Tuna, green beans, potato, carrot, onion and boiled egg over lettuce, dressed with olive oil.</p>
-          </div>
+          <div class="txt"><h3>Nicoise Salad <span class="tags"><svg class="ic" viewBox="0 0 100 100" role="img" aria-label="no gluten ingredients"><title>no gluten ingredients</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M50 90V34"/><path d="M50 48C38 48 30 40 30 26 44 26 50 34 50 48Z"/><path d="M50 48C62 48 70 40 70 26 56 26 50 34 50 48Z"/><path d="M50 70C38 70 30 62 30 48 44 48 50 56 50 70Z"/><path d="M50 70C62 70 70 62 70 48 56 48 50 56 50 70Z"/><path d="M14 92 88 12"/></g></svg></span></h3><p class="p">90 dhs</p><p class="d">Tuna, green beans, potato, carrot, onion and boiled egg over lettuce, dressed with olive oil.</p></div>
         </article>
       </div>
     </section>
@@ -250,43 +169,23 @@ footer a { color:var(--head); }
       <div class="grid">
         <article class="card">
           <img src="images/moroccan_soup.webp" alt="Moroccan Soup" loading="lazy" width="560" height="560">
-          <div class="txt">
-            <h3>Moroccan Soup <span class="v" title="vegetarian">V</span></h3>
-            <p class="p">50 dhs</p>
-            <p class="d">Harira. Chickpeas and lentils simmered slowly with tomato and the spices of the Marrakech souk, served with lemon and dates.</p>
-          </div>
+          <div class="txt"><h3>Moroccan Soup</h3><p class="p">50 dhs</p><p class="d">Harira. Beef, chickpeas and lentils simmered slowly with tomato and the spices of the Marrakech souk, served with lemon and dates.</p></div>
         </article>
         <article class="card">
           <img src="images/broccoli_soup.webp" alt="Broccoli Soup" loading="lazy" width="560" height="560">
-          <div class="txt">
-            <h3>Broccoli Soup <span class="v" title="vegetarian">V</span></h3>
-            <p class="p">45 dhs</p>
-            <p class="d">Broccoli and cream, blended smooth and simply seasoned, finished with parsley.</p>
-          </div>
+          <div class="txt"><h3>Broccoli Soup <span class="tags"><svg class="ic" viewBox="0 0 100 100" role="img" aria-label="vegetarian"><title>vegetarian</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M82 14C82 52 64 76 26 82 22 48 42 20 82 14Z"/><path d="M26 82C36 64 50 48 70 30"/></g></svg><svg class="ic" viewBox="0 0 100 100" role="img" aria-label="no gluten ingredients"><title>no gluten ingredients</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M50 90V34"/><path d="M50 48C38 48 30 40 30 26 44 26 50 34 50 48Z"/><path d="M50 48C62 48 70 40 70 26 56 26 50 34 50 48Z"/><path d="M50 70C38 70 30 62 30 48 44 48 50 56 50 70Z"/><path d="M50 70C62 70 70 62 70 48 56 48 50 56 50 70Z"/><path d="M14 92 88 12"/></g></svg></span></h3><p class="p">45 dhs</p><p class="d">Broccoli and cream, blended smooth and simply seasoned, finished with parsley.</p></div>
         </article>
         <article class="card">
           <img src="images/iranian_soup.webp" alt="Iranian Soup" loading="lazy" width="560" height="560">
-          <div class="txt">
-            <h3>Iranian Soup <span class="v" title="vegetarian">V</span></h3>
-            <p class="p">45 dhs</p>
-            <p class="d">Velvety and herb laden, with vegetables and warm spice.</p>
-          </div>
+          <div class="txt"><h3>Iranian Soup <span class="tags"><svg class="ic" viewBox="0 0 100 100" role="img" aria-label="vegetarian"><title>vegetarian</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M82 14C82 52 64 76 26 82 22 48 42 20 82 14Z"/><path d="M26 82C36 64 50 48 70 30"/></g></svg></span></h3><p class="p">45 dhs</p><p class="d">Velvety and herb laden, with vegetables and warm spice.</p></div>
         </article>
         <article class="card">
           <img src="images/potato_soup.webp" alt="Potato Soup" loading="lazy" width="560" height="560">
-          <div class="txt">
-            <h3>Potato Soup <span class="v" title="vegetarian">V</span></h3>
-            <p class="p">45 dhs</p>
-            <p class="d">Potatoes blended smooth and velvety, finished with a swirl of cream, grated cheese and fresh parsley.</p>
-          </div>
+          <div class="txt"><h3>Potato Soup <span class="tags"><svg class="ic" viewBox="0 0 100 100" role="img" aria-label="vegetarian"><title>vegetarian</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M82 14C82 52 64 76 26 82 22 48 42 20 82 14Z"/><path d="M26 82C36 64 50 48 70 30"/></g></svg><svg class="ic" viewBox="0 0 100 100" role="img" aria-label="no gluten ingredients"><title>no gluten ingredients</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M50 90V34"/><path d="M50 48C38 48 30 40 30 26 44 26 50 34 50 48Z"/><path d="M50 48C62 48 70 40 70 26 56 26 50 34 50 48Z"/><path d="M50 70C38 70 30 62 30 48 44 48 50 56 50 70Z"/><path d="M50 70C62 70 70 62 70 48 56 48 50 56 50 70Z"/><path d="M14 92 88 12"/></g></svg></span></h3><p class="p">45 dhs</p><p class="d">Potatoes blended smooth and velvety, finished with a swirl of cream, grated cheese and fresh parsley.</p></div>
         </article>
         <article class="card">
           <img src="images/vegetable_soup.webp" alt="Vegetable Soup" loading="lazy" width="560" height="560">
-          <div class="txt">
-            <h3>Vegetable Soup <span class="v" title="vegetarian">V</span></h3>
-            <p class="p">45 dhs</p>
-            <p class="d">Vegetables picked from the garden, simmered soft and blended smooth, finished with a thread of olive oil.</p>
-          </div>
+          <div class="txt"><h3>Vegetable Soup <span class="tags"><svg class="ic" viewBox="0 0 100 100" role="img" aria-label="vegetarian"><title>vegetarian</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M82 14C82 52 64 76 26 82 22 48 42 20 82 14Z"/><path d="M26 82C36 64 50 48 70 30"/></g></svg><svg class="ic" viewBox="0 0 100 100" role="img" aria-label="vegan"><title>vegan</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M50 92V44"/><path d="M50 48C50 28 38 16 16 16 16 38 28 50 50 48Z"/><path d="M50 62C50 44 62 32 84 32 84 54 72 64 50 62Z"/></g></svg><svg class="ic" viewBox="0 0 100 100" role="img" aria-label="no gluten ingredients"><title>no gluten ingredients</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M50 90V34"/><path d="M50 48C38 48 30 40 30 26 44 26 50 34 50 48Z"/><path d="M50 48C62 48 70 40 70 26 56 26 50 34 50 48Z"/><path d="M50 70C38 70 30 62 30 48 44 48 50 56 50 70Z"/><path d="M50 70C62 70 70 62 70 48 56 48 50 56 50 70Z"/><path d="M14 92 88 12"/></g></svg></span></h3><p class="p">45 dhs</p><p class="d">Vegetables picked from the garden, simmered soft and blended smooth, finished with a thread of olive oil.</p></div>
         </article>
       </div>
     </section>
@@ -295,35 +194,19 @@ footer a { color:var(--head); }
       <div class="grid">
         <article class="card">
           <img src="images/chicken_sandwich.webp" alt="Chicken Sandwich" loading="lazy" width="560" height="560">
-          <div class="txt">
-            <h3>Chicken Sandwich</h3>
-            <p class="p">85 dhs</p>
-            <p class="d">Sauced chicken breast with lettuce, tomato, cheddar and crisp fried onion, in warm pita.</p>
-          </div>
+          <div class="txt"><h3>Chicken Sandwich</h3><p class="p">85 dhs</p><p class="d">Sauced chicken breast with lettuce, tomato, cheddar and crisp fried onion, in warm pita.</p></div>
         </article>
         <article class="card">
           <img src="images/kefta_sandwich.webp" alt="Kefta Sandwich" loading="lazy" width="560" height="560">
-          <div class="txt">
-            <h3>Kefta Sandwich</h3>
-            <p class="p">80 dhs</p>
-            <p class="d">Spiced minced meat with lettuce, tomato, cheddar and crisp fried onion, in warm pita.</p>
-          </div>
+          <div class="txt"><h3>Kefta Sandwich</h3><p class="p">80 dhs</p><p class="d">Spiced minced meat with lettuce, tomato, cheddar and crisp fried onion, in warm pita.</p></div>
         </article>
         <article class="card">
           <img src="images/vegetarian_sandwich.webp" alt="Vegetarian Sandwich" loading="lazy" width="560" height="560">
-          <div class="txt">
-            <h3>Vegetarian Sandwich <span class="v" title="vegetarian">V</span></h3>
-            <p class="p">75 dhs</p>
-            <p class="d">Grilled garden vegetables with lettuce, tomato, cheddar and crisp fried onion, in warm pita.</p>
-          </div>
+          <div class="txt"><h3>Vegetarian Sandwich <span class="tags"><svg class="ic" viewBox="0 0 100 100" role="img" aria-label="vegetarian"><title>vegetarian</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M82 14C82 52 64 76 26 82 22 48 42 20 82 14Z"/><path d="M26 82C36 64 50 48 70 30"/></g></svg></span></h3><p class="p">75 dhs</p><p class="d">Grilled garden vegetables with lettuce, tomato, cheddar and crisp fried onion, in warm pita.</p></div>
         </article>
         <article class="card">
           <img src="images/tuna_sandwich.webp" alt="Tuna Sandwich" loading="lazy" width="560" height="560">
-          <div class="txt">
-            <h3>Tuna Sandwich</h3>
-            <p class="p">70 dhs</p>
-            <p class="d">Tuna with lettuce, tomato, cheddar and crisp fried onion, in warm pita.</p>
-          </div>
+          <div class="txt"><h3>Tuna Sandwich</h3><p class="p">70 dhs</p><p class="d">Tuna with lettuce, tomato, cheddar and crisp fried onion, in warm pita.</p></div>
         </article>
       </div>
       <p class="note">Add French fries +20 dhs</p>
@@ -333,75 +216,39 @@ footer a { color:var(--head); }
       <div class="grid">
         <article class="card">
           <img src="images/french_fries.webp" alt="French Fries" loading="lazy" width="560" height="560">
-          <div class="txt">
-            <h3>French Fries <span class="v" title="vegetarian">V</span></h3>
-            <p class="p">20 dhs</p>
-            <p class="d">Fried crisp and lightly salted, served in a basket.</p>
-          </div>
+          <div class="txt"><h3>French Fries <span class="tags"><svg class="ic" viewBox="0 0 100 100" role="img" aria-label="vegetarian"><title>vegetarian</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M82 14C82 52 64 76 26 82 22 48 42 20 82 14Z"/><path d="M26 82C36 64 50 48 70 30"/></g></svg><svg class="ic" viewBox="0 0 100 100" role="img" aria-label="vegan"><title>vegan</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M50 92V44"/><path d="M50 48C50 28 38 16 16 16 16 38 28 50 50 48Z"/><path d="M50 62C50 44 62 32 84 32 84 54 72 64 50 62Z"/></g></svg><svg class="ic" viewBox="0 0 100 100" role="img" aria-label="no gluten ingredients"><title>no gluten ingredients</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M50 90V34"/><path d="M50 48C38 48 30 40 30 26 44 26 50 34 50 48Z"/><path d="M50 48C62 48 70 40 70 26 56 26 50 34 50 48Z"/><path d="M50 70C38 70 30 62 30 48 44 48 50 56 50 70Z"/><path d="M50 70C62 70 70 62 70 48 56 48 50 56 50 70Z"/><path d="M14 92 88 12"/></g></svg></span></h3><p class="p">20 dhs</p><p class="d">Fried crisp and lightly salted, served in a basket.</p></div>
         </article>
         <article class="card">
           <img src="images/briwate.webp" alt="Briwate" loading="lazy" width="560" height="560">
-          <div class="txt">
-            <h3>Briwate</h3>
-            <p class="p">70 dhs</p>
-            <p class="d">Moroccan spring rolls, folded and fried to order, with sweet and sour sauce for dipping. Chicken, beef or vegetable.</p>
-          </div>
+          <div class="txt"><h3>Briwate</h3><p class="p">70 dhs</p><p class="d">Moroccan spring rolls, folded and fried to order, with sweet and sour sauce for dipping. Chicken, beef or vegetable.</p></div>
         </article>
         <article class="card">
           <img src="images/curry_puffs.webp" alt="Curry Puffs" loading="lazy" width="560" height="560">
-          <div class="txt">
-            <h3>Curry Puffs</h3>
-            <p class="p">60 dhs</p>
-            <p class="d">Flaky pastry filled with curried potato and chicken, fried until golden.</p>
-          </div>
+          <div class="txt"><h3>Curry Puffs</h3><p class="p">60 dhs</p><p class="d">Flaky pastry filled with curried potato and chicken, fried until golden.</p></div>
         </article>
         <article class="card">
           <img src="images/mini_pastillas.webp" alt="Mini Pastillas" loading="lazy" width="560" height="560">
-          <div class="txt">
-            <h3>Mini Pastillas</h3>
-            <p class="p">70 dhs</p>
-            <p class="d">Small pies of seasoned chicken and almond, dusted with sugar and cinnamon.</p>
-          </div>
+          <div class="txt"><h3>Mini Pastillas <span class="tags"><svg class="ic" viewBox="0 0 100 100" role="img" aria-label="contains nuts"><title>contains nuts</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M50 8C70 26 76 50 66 70 60 82 40 82 34 70 24 50 30 26 50 8Z"/></g></svg></span></h3><p class="p">70 dhs</p><p class="d">Small pies of seasoned chicken and almond, dusted with sugar and cinnamon.</p></div>
         </article>
         <article class="card">
           <img src="images/vietnamese_rolls.webp" alt="Vietnamese Spring Rolls" loading="lazy" width="560" height="560">
-          <div class="txt">
-            <h3>Vietnamese Spring Rolls</h3>
-            <p class="p">75 dhs</p>
-            <p class="d">Rice paper rolled around fresh vegetables and prawn, with sweet chilli and soy for dipping.</p>
-          </div>
+          <div class="txt"><h3>Vietnamese Spring Rolls</h3><p class="p">75 dhs</p><p class="d">Rice paper rolled around fresh vegetables and prawn, with sweet chilli and soy for dipping.</p></div>
         </article>
         <article class="card">
           <img src="images/patatas_bravas.webp" alt="Patatas Bravas" loading="lazy" width="560" height="560">
-          <div class="txt">
-            <h3>Patatas Bravas <span class="v" title="vegetarian">V</span></h3>
-            <p class="p">50 dhs</p>
-            <p class="d">Crisp golden potatoes under a smoky tomato sauce, with a drizzle of mayonnaise.</p>
-          </div>
+          <div class="txt"><h3>Patatas Bravas <span class="tags"><svg class="ic" viewBox="0 0 100 100" role="img" aria-label="vegetarian"><title>vegetarian</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M82 14C82 52 64 76 26 82 22 48 42 20 82 14Z"/><path d="M26 82C36 64 50 48 70 30"/></g></svg><svg class="ic" viewBox="0 0 100 100" role="img" aria-label="no gluten ingredients"><title>no gluten ingredients</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M50 90V34"/><path d="M50 48C38 48 30 40 30 26 44 26 50 34 50 48Z"/><path d="M50 48C62 48 70 40 70 26 56 26 50 34 50 48Z"/><path d="M50 70C38 70 30 62 30 48 44 48 50 56 50 70Z"/><path d="M50 70C62 70 70 62 70 48 56 48 50 56 50 70Z"/><path d="M14 92 88 12"/></g></svg></span></h3><p class="p">50 dhs</p><p class="d">Crisp golden potatoes under a smoky tomato sauce, with a drizzle of mayonnaise.</p></div>
         </article>
         <article class="card">
           <img src="images/zaalouk.webp" alt="Zaalouk" loading="lazy" width="560" height="560">
-          <div class="txt">
-            <h3>Zaalouk <span class="v" title="vegetarian">V</span></h3>
-            <p class="p">45 dhs</p>
-            <p class="d">Aubergine cooked down slowly with tomato, garlic and Moroccan spice. Served warm with batbout.</p>
-          </div>
+          <div class="txt"><h3>Zaalouk <span class="tags"><svg class="ic" viewBox="0 0 100 100" role="img" aria-label="vegetarian"><title>vegetarian</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M82 14C82 52 64 76 26 82 22 48 42 20 82 14Z"/><path d="M26 82C36 64 50 48 70 30"/></g></svg><svg class="ic" viewBox="0 0 100 100" role="img" aria-label="vegan"><title>vegan</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M50 92V44"/><path d="M50 48C50 28 38 16 16 16 16 38 28 50 50 48Z"/><path d="M50 62C50 44 62 32 84 32 84 54 72 64 50 62Z"/></g></svg></span></h3><p class="p">45 dhs</p><p class="d">Aubergine cooked down slowly with tomato, garlic and Moroccan spice. Served warm with batbout.</p></div>
         </article>
         <article class="card">
           <img src="images/korean_fried_chicken.webp" alt="Korean Fried Chicken" loading="lazy" width="560" height="560">
-          <div class="txt">
-            <h3>Korean Fried Chicken</h3>
-            <p class="p">80 dhs</p>
-            <p class="d">Five wings, fried twice and tossed in a sweet and spicy glaze, finished with sesame.</p>
-          </div>
+          <div class="txt"><h3>Korean Fried Chicken</h3><p class="p">80 dhs</p><p class="d">Five wings, fried twice and tossed in a sweet and spicy glaze, finished with sesame.</p></div>
         </article>
         <article class="card">
           <img src="images/garlic_shrimp.webp" alt="Garlic Shrimp" loading="lazy" width="560" height="560">
-          <div class="txt">
-            <h3>Garlic Shrimp</h3>
-            <p class="p">90 dhs</p>
-            <p class="d">Five jumbo shrimp seared in olive oil with garlic, parsley and a little paprika.</p>
-          </div>
+          <div class="txt"><h3>Garlic Shrimp <span class="tags"><svg class="ic" viewBox="0 0 100 100" role="img" aria-label="no gluten ingredients"><title>no gluten ingredients</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M50 90V34"/><path d="M50 48C38 48 30 40 30 26 44 26 50 34 50 48Z"/><path d="M50 48C62 48 70 40 70 26 56 26 50 34 50 48Z"/><path d="M50 70C38 70 30 62 30 48 44 48 50 56 50 70Z"/><path d="M50 70C62 70 70 62 70 48 56 48 50 56 50 70Z"/><path d="M14 92 88 12"/></g></svg></span></h3><p class="p">90 dhs</p><p class="d">Five jumbo shrimp seared in olive oil with garlic, parsley and a little paprika.</p></div>
         </article>
       </div>
     </section>
@@ -410,68 +257,35 @@ footer a { color:var(--head); }
       <div class="grid">
         <article class="card">
           <img src="images/djaj_ou_zitoun.webp" alt="Djaj ou Zitoun" loading="lazy" width="560" height="560">
-          <div class="txt">
-            <h3>Djaj ou Zitoun</h3>
-            <p class="p">140 dhs</p>
-            <p class="d">Chicken cooked slowly with olives from Riad Mayo, preserved lemon and Moroccan spice. The classic.</p>
-          </div>
+          <div class="txt"><h3>Djaj ou Zitoun <span class="tags"><svg class="ic" viewBox="0 0 100 100" role="img" aria-label="no gluten ingredients"><title>no gluten ingredients</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M50 90V34"/><path d="M50 48C38 48 30 40 30 26 44 26 50 34 50 48Z"/><path d="M50 48C62 48 70 40 70 26 56 26 50 34 50 48Z"/><path d="M50 70C38 70 30 62 30 48 44 48 50 56 50 70Z"/><path d="M50 70C62 70 70 62 70 48 56 48 50 56 50 70Z"/><path d="M14 92 88 12"/></g></svg></span></h3><p class="p">140 dhs</p><p class="d">Chicken cooked slowly with olives from Riad Mayo, preserved lemon and Moroccan spice. The classic.</p></div>
         </article>
         <article class="card">
           <img src="images/djaj_bel_batata.webp" alt="Djaj bel Batata" loading="lazy" width="560" height="560">
-          <div class="txt">
-            <h3>Djaj bel Batata</h3>
-            <p class="p">150 dhs</p>
-            <p class="d">Chicken cooked slowly with potatoes, peas and our own olives in a golden saffron sauce. Can also be made with beef.</p>
-          </div>
+          <div class="txt"><h3>Djaj bel Batata <span class="tags"><svg class="ic" viewBox="0 0 100 100" role="img" aria-label="no gluten ingredients"><title>no gluten ingredients</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M50 90V34"/><path d="M50 48C38 48 30 40 30 26 44 26 50 34 50 48Z"/><path d="M50 48C62 48 70 40 70 26 56 26 50 34 50 48Z"/><path d="M50 70C38 70 30 62 30 48 44 48 50 56 50 70Z"/><path d="M50 70C62 70 70 62 70 48 56 48 50 56 50 70Z"/><path d="M14 92 88 12"/></g></svg></span></h3><p class="p">150 dhs</p><p class="d">Chicken cooked slowly with potatoes, peas and our own olives in a golden saffron sauce. Can also be made with beef.</p></div>
         </article>
         <article class="card">
           <img src="images/kefta_matisha.webp" alt="Kefta bel Matisha" loading="lazy" width="560" height="560">
-          <div class="txt">
-            <h3>Kefta bel Matisha</h3>
-            <p class="p">110 dhs</p>
-            <p class="d">Small meatballs stewed in spiced tomato until the sauce thickens around them, scattered with parsley.</p>
-          </div>
+          <div class="txt"><h3>Kefta bel Matisha</h3><p class="p">110 dhs</p><p class="d">Small meatballs stewed in spiced tomato until the sauce thickens around them, scattered with parsley.</p></div>
         </article>
         <article class="card">
           <img src="images/lhem.webp" alt="Lhem" loading="lazy" width="560" height="560">
-          <div class="txt">
-            <h3>Lhem</h3>
-            <p class="p">150 dhs</p>
-            <p class="d">Lamb with carrots, courgettes and potatoes from the garden, cooked slowly until everything is tender.</p>
-          </div>
+          <div class="txt"><h3>Lhem <span class="tags"><svg class="ic" viewBox="0 0 100 100" role="img" aria-label="no gluten ingredients"><title>no gluten ingredients</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M50 90V34"/><path d="M50 48C38 48 30 40 30 26 44 26 50 34 50 48Z"/><path d="M50 48C62 48 70 40 70 26 56 26 50 34 50 48Z"/><path d="M50 70C38 70 30 62 30 48 44 48 50 56 50 70Z"/><path d="M50 70C62 70 70 62 70 48 56 48 50 56 50 70Z"/><path d="M14 92 88 12"/></g></svg></span></h3><p class="p">150 dhs</p><p class="d">Lamb with carrots, courgettes and potatoes from the garden, cooked slowly until everything is tender.</p></div>
         </article>
         <article class="card">
           <img src="images/lhem_bel_barkouk.webp" alt="Lhem bel Barkouk" loading="lazy" width="560" height="560">
-          <div class="txt">
-            <h3>Lhem bel Barkouk</h3>
-            <p class="p">150 dhs</p>
-            <p class="d">Beef with sweet prunes, aromatic with spice, topped with roasted almonds.</p>
-          </div>
+          <div class="txt"><h3>Lhem bel Barkouk <span class="tags"><svg class="ic" viewBox="0 0 100 100" role="img" aria-label="no gluten ingredients"><title>no gluten ingredients</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M50 90V34"/><path d="M50 48C38 48 30 40 30 26 44 26 50 34 50 48Z"/><path d="M50 48C62 48 70 40 70 26 56 26 50 34 50 48Z"/><path d="M50 70C38 70 30 62 30 48 44 48 50 56 50 70Z"/><path d="M50 70C62 70 70 62 70 48 56 48 50 56 50 70Z"/><path d="M14 92 88 12"/></g></svg><svg class="ic" viewBox="0 0 100 100" role="img" aria-label="contains nuts"><title>contains nuts</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M50 8C70 26 76 50 66 70 60 82 40 82 34 70 24 50 30 26 50 8Z"/></g></svg></span></h3><p class="p">150 dhs</p><p class="d">Beef with sweet prunes, aromatic with spice, topped with roasted almonds.</p></div>
         </article>
         <article class="card">
           <img src="images/makfoul.webp" alt="Makfoul" loading="lazy" width="560" height="560">
-          <div class="txt">
-            <h3>Makfoul</h3>
-            <p class="p">150 dhs</p>
-            <p class="d">Lamb or beef under a blanket of caramelised onion and herbs.</p>
-          </div>
+          <div class="txt"><h3>Makfoul <span class="tags"><svg class="ic" viewBox="0 0 100 100" role="img" aria-label="no gluten ingredients"><title>no gluten ingredients</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M50 90V34"/><path d="M50 48C38 48 30 40 30 26 44 26 50 34 50 48Z"/><path d="M50 48C62 48 70 40 70 26 56 26 50 34 50 48Z"/><path d="M50 70C38 70 30 62 30 48 44 48 50 56 50 70Z"/><path d="M50 70C62 70 70 62 70 48 56 48 50 56 50 70Z"/><path d="M14 92 88 12"/></g></svg></span></h3><p class="p">150 dhs</p><p class="d">Lamb or beef under a blanket of caramelised onion and herbs.</p></div>
         </article>
         <article class="card">
           <img src="images/khoudra.webp" alt="Khoudra" loading="lazy" width="560" height="560">
-          <div class="txt">
-            <h3>Khoudra <span class="v" title="vegetarian">V</span></h3>
-            <p class="p">120 dhs</p>
-            <p class="d">Vegetables picked from the Riad Mayo garden, cooked slowly in a savoury blend of Moroccan spice.</p>
-          </div>
+          <div class="txt"><h3>Khoudra <span class="tags"><svg class="ic" viewBox="0 0 100 100" role="img" aria-label="vegetarian"><title>vegetarian</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M82 14C82 52 64 76 26 82 22 48 42 20 82 14Z"/><path d="M26 82C36 64 50 48 70 30"/></g></svg><svg class="ic" viewBox="0 0 100 100" role="img" aria-label="vegan"><title>vegan</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M50 92V44"/><path d="M50 48C50 28 38 16 16 16 16 38 28 50 50 48Z"/><path d="M50 62C50 44 62 32 84 32 84 54 72 64 50 62Z"/></g></svg><svg class="ic" viewBox="0 0 100 100" role="img" aria-label="no gluten ingredients"><title>no gluten ingredients</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M50 90V34"/><path d="M50 48C38 48 30 40 30 26 44 26 50 34 50 48Z"/><path d="M50 48C62 48 70 40 70 26 56 26 50 34 50 48Z"/><path d="M50 70C38 70 30 62 30 48 44 48 50 56 50 70Z"/><path d="M50 70C62 70 70 62 70 48 56 48 50 56 50 70Z"/><path d="M14 92 88 12"/></g></svg></span></h3><p class="p">120 dhs</p><p class="d">Vegetables picked from the Riad Mayo garden, cooked slowly in a savoury blend of Moroccan spice.</p></div>
         </article>
         <article class="card">
           <!-- Tajine t'Hout has no photo yet. When one is added: <img src="images/tajine_thout.webp" alt="Tajine t'Hout" loading="lazy" width="560" height="560"> -->
-
-          <div class="txt">
-            <h3>Tajine t&#x27;Hout</h3>
-            <p class="p">140 dhs</p>
-            <p class="d">Cod fillets with garden vegetables and Moroccan spice. The tajine, done with fish.</p>
-          </div>
+          <div class="txt"><h3>Tajine t&#x27;Hout <span class="tags"><svg class="ic" viewBox="0 0 100 100" role="img" aria-label="no gluten ingredients"><title>no gluten ingredients</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M50 90V34"/><path d="M50 48C38 48 30 40 30 26 44 26 50 34 50 48Z"/><path d="M50 48C62 48 70 40 70 26 56 26 50 34 50 48Z"/><path d="M50 70C38 70 30 62 30 48 44 48 50 56 50 70Z"/><path d="M50 70C62 70 70 62 70 48 56 48 50 56 50 70Z"/><path d="M14 92 88 12"/></g></svg></span></h3><p class="p">140 dhs</p><p class="d">Cod fillets with garden vegetables and Moroccan spice. The tajine, done with fish.</p></div>
         </article>
       </div>
     </section>
@@ -481,43 +295,23 @@ footer a { color:var(--head); }
       <div class="grid">
         <article class="card">
           <img src="images/seffa.webp" alt="Seffa" loading="lazy" width="560" height="560">
-          <div class="txt">
-            <h3>Seffa</h3>
-            <p class="p">130 dhs</p>
-            <p class="d">Broken vermicelli steamed until fine, with Moroccan seasoned chicken, sugar and cinnamon.</p>
-          </div>
+          <div class="txt"><h3>Seffa <span class="tags"><svg class="ic" viewBox="0 0 100 100" role="img" aria-label="contains nuts"><title>contains nuts</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M50 8C70 26 76 50 66 70 60 82 40 82 34 70 24 50 30 26 50 8Z"/></g></svg></span></h3><p class="p">130 dhs</p><p class="d">Broken vermicelli steamed until fine, with Moroccan seasoned chicken, sugar and cinnamon.</p></div>
         </article>
         <article class="card">
           <img src="images/pastilla_djaj.webp" alt="Pastilla Djaj" loading="lazy" width="560" height="560">
-          <div class="txt">
-            <h3>Pastilla Djaj</h3>
-            <p class="p">120 dhs</p>
-            <p class="d">Layer upon layer of paper thin pastry over shredded chicken, almonds and spice. Sweet and savoury at once.</p>
-          </div>
+          <div class="txt"><h3>Pastilla Djaj <span class="tags"><svg class="ic" viewBox="0 0 100 100" role="img" aria-label="contains nuts"><title>contains nuts</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M50 8C70 26 76 50 66 70 60 82 40 82 34 70 24 50 30 26 50 8Z"/></g></svg></span></h3><p class="p">120 dhs</p><p class="d">Layer upon layer of paper thin pastry over shredded chicken, almonds and spice. Sweet and savoury at once.</p></div>
         </article>
         <article class="card">
           <img src="images/mechoui.webp" alt="Mechoui" loading="lazy" width="560" height="560">
-          <div class="txt">
-            <h3>Mechoui</h3>
-            <p class="p">500 dhs</p>
-            <p class="d">Lamb roasted long and slow with caramelised onion, until the outside crisps and the inside gives way. A dish for a celebration. Serves three.</p>
-          </div>
+          <div class="txt"><h3>Mechoui <span class="tags"><svg class="ic" viewBox="0 0 100 100" role="img" aria-label="no gluten ingredients"><title>no gluten ingredients</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M50 90V34"/><path d="M50 48C38 48 30 40 30 26 44 26 50 34 50 48Z"/><path d="M50 48C62 48 70 40 70 26 56 26 50 34 50 48Z"/><path d="M50 70C38 70 30 62 30 48 44 48 50 56 50 70Z"/><path d="M50 70C62 70 70 62 70 48 56 48 50 56 50 70Z"/><path d="M14 92 88 12"/></g></svg></span></h3><p class="p">500 dhs</p><p class="d">Lamb roasted long and slow with caramelised onion, until the outside crisps and the inside gives way. A dish for a celebration. Serves three.</p></div>
         </article>
         <article class="card">
           <img src="images/cous_cous.webp" alt="Cous Cous" loading="lazy" width="560" height="560">
-          <div class="txt">
-            <h3>Cous Cous</h3>
-            <p class="p">180 dhs</p>
-            <p class="d">A dish that dates back to the 11th century. Grains steamed light and fluffy, topped with vegetables from our garden, chickpeas and tender beef, with an aromatic spiced sauce poured over.</p>
-          </div>
+          <div class="txt"><h3>Cous Cous</h3><p class="p">180 dhs</p><p class="d">A dish that dates back to the 11th century. Grains steamed light and fluffy, topped with vegetables from our garden, chickpeas and tender beef, with an aromatic spiced sauce poured over.</p></div>
         </article>
         <article class="card">
           <img src="images/tanjia.webp" alt="Tanjia Marrakchia" loading="lazy" width="560" height="560">
-          <div class="txt">
-            <h3>Tanjia Marrakchia</h3>
-            <p class="p">200 dhs</p>
-            <p class="d">Marrakech&#x27;s own. Lamb or beef sealed in a clay urn and cooked slowly with preserved lemon and saffron, until it falls apart at the touch of a fork.</p>
-          </div>
+          <div class="txt"><h3>Tanjia Marrakchia <span class="tags"><svg class="ic" viewBox="0 0 100 100" role="img" aria-label="no gluten ingredients"><title>no gluten ingredients</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M50 90V34"/><path d="M50 48C38 48 30 40 30 26 44 26 50 34 50 48Z"/><path d="M50 48C62 48 70 40 70 26 56 26 50 34 50 48Z"/><path d="M50 70C38 70 30 62 30 48 44 48 50 56 50 70Z"/><path d="M50 70C62 70 70 62 70 48 56 48 50 56 50 70Z"/><path d="M14 92 88 12"/></g></svg></span></h3><p class="p">200 dhs</p><p class="d">Marrakech&#x27;s own. Lamb or beef sealed in a clay urn and cooked slowly with preserved lemon and saffron, until it falls apart at the touch of a fork.</p></div>
         </article>
       </div>
     </section>
@@ -526,67 +320,35 @@ footer a { color:var(--head); }
       <div class="grid">
         <article class="card">
           <img src="images/korean_chicken_rice.webp" alt="Korean Fried Chicken" loading="lazy" width="560" height="560">
-          <div class="txt">
-            <h3>Korean Fried Chicken</h3>
-            <p class="p">120 dhs</p>
-            <p class="d">Crisp chicken in a sweet and spicy glaze, served with steamed rice.</p>
-          </div>
+          <div class="txt"><h3>Korean Fried Chicken</h3><p class="p">120 dhs</p><p class="d">Crisp chicken in a sweet and spicy glaze, served with steamed rice.</p></div>
         </article>
         <article class="card">
           <img src="images/nasi_goreng.webp" alt="Nasi Goreng" loading="lazy" width="560" height="560">
-          <div class="txt">
-            <h3>Nasi Goreng</h3>
-            <p class="p">150 dhs</p>
-            <p class="d">Indonesian egg fried rice with chicken and crunchy vegetables.</p>
-          </div>
+          <div class="txt"><h3>Nasi Goreng</h3><p class="p">150 dhs</p><p class="d">Indonesian egg fried rice with chicken and crunchy vegetables.</p></div>
         </article>
         <article class="card">
           <img src="images/chicken_rendang.webp" alt="Chicken Rendang" loading="lazy" width="560" height="560">
-          <div class="txt">
-            <h3>Chicken Rendang</h3>
-            <p class="p">150 dhs</p>
-            <p class="d">Chicken cooked slowly in a rich golden coconut sauce, with rice, peanuts, cucumber and boiled egg.</p>
-          </div>
+          <div class="txt"><h3>Chicken Rendang <span class="tags"><svg class="ic" viewBox="0 0 100 100" role="img" aria-label="contains nuts"><title>contains nuts</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M50 8C70 26 76 50 66 70 60 82 40 82 34 70 24 50 30 26 50 8Z"/></g></svg></span></h3><p class="p">150 dhs</p><p class="d">Chicken cooked slowly in a rich golden coconut sauce, with rice, peanuts, cucumber and boiled egg.</p></div>
         </article>
         <article class="card">
           <img src="images/mushroom_beef.webp" alt="Mushroom Beef" loading="lazy" width="560" height="560">
-          <div class="txt">
-            <h3>Mushroom Beef</h3>
-            <p class="p">160 dhs</p>
-            <p class="d">Tender steak in a deep mushroom and ginger reduction, savoury with a subtle hint of sweetness.</p>
-          </div>
+          <div class="txt"><h3>Mushroom Beef</h3><p class="p">160 dhs</p><p class="d">Tender steak in a deep mushroom and ginger reduction, savoury with a subtle hint of sweetness.</p></div>
         </article>
         <article class="card">
           <img src="images/curry_stew.webp" alt="Curry Stew" loading="lazy" width="560" height="560">
-          <div class="txt">
-            <h3>Curry Stew <span class="v" title="vegetarian">V</span></h3>
-            <p class="p">130 dhs</p>
-            <p class="d">A hearty curry of garden vegetables, bright with lemongrass and coconut.</p><p class="add">add Chicken +10 dhs · Beef +15 dhs · Shrimp +20 dhs</p>
-          </div>
+          <div class="txt"><h3>Curry Stew <span class="tags"><svg class="ic" viewBox="0 0 100 100" role="img" aria-label="vegetarian"><title>vegetarian</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M82 14C82 52 64 76 26 82 22 48 42 20 82 14Z"/><path d="M26 82C36 64 50 48 70 30"/></g></svg><svg class="ic" viewBox="0 0 100 100" role="img" aria-label="vegan"><title>vegan</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M50 92V44"/><path d="M50 48C50 28 38 16 16 16 16 38 28 50 50 48Z"/><path d="M50 62C50 44 62 32 84 32 84 54 72 64 50 62Z"/></g></svg></span></h3><p class="p">130 dhs</p><p class="d">A hearty curry of garden vegetables, bright with lemongrass and coconut.</p><p class="add">add Chicken +10 dhs · Beef +15 dhs · Shrimp +20 dhs</p></div>
         </article>
         <article class="card">
           <img src="images/wok_noodles.webp" alt="Wok Fried Noodles" loading="lazy" width="560" height="560">
-          <div class="txt">
-            <h3>Wok Fried Noodles <span class="v" title="vegetarian">V</span></h3>
-            <p class="p">120 dhs</p>
-            <p class="d">Noodles tossed with crunchy vegetables and savoury sauces, finished with spring onion and sesame.</p><p class="add">add Chicken +15 dhs · Beef +15 dhs · Shrimp +20 dhs</p>
-          </div>
+          <div class="txt"><h3>Wok Fried Noodles <span class="tags"><svg class="ic" viewBox="0 0 100 100" role="img" aria-label="vegetarian"><title>vegetarian</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M82 14C82 52 64 76 26 82 22 48 42 20 82 14Z"/><path d="M26 82C36 64 50 48 70 30"/></g></svg></span></h3><p class="p">120 dhs</p><p class="d">Noodles tossed with crunchy vegetables and savoury sauces, finished with spring onion and sesame.</p><p class="add">add Chicken +15 dhs · Beef +15 dhs · Shrimp +20 dhs</p></div>
         </article>
         <article class="card">
           <img src="images/sweet_sour_fish.webp" alt="Sweet and Sour Fish" loading="lazy" width="560" height="560">
-          <div class="txt">
-            <h3>Sweet and Sour Fish</h3>
-            <p class="p">160 dhs</p>
-            <p class="d">Cod fillets fried and cloaked in sweet and sour sauce, with sauteed peppers and onions and steamed rice.</p>
-          </div>
+          <div class="txt"><h3>Sweet and Sour Fish</h3><p class="p">160 dhs</p><p class="d">Cod fillets fried and cloaked in sweet and sour sauce, with sauteed peppers and onions and steamed rice.</p></div>
         </article>
         <article class="card">
           <img src="images/ayam_oren.webp" alt="Ayam Oren" loading="lazy" width="560" height="560">
-          <div class="txt">
-            <h3>Ayam Oren</h3>
-            <p class="p">120 dhs</p>
-            <p class="d">Chicken breast in a Malaysian inspired tomato and onion sauce, with steamed rice.</p>
-          </div>
+          <div class="txt"><h3>Ayam Oren</h3><p class="p">120 dhs</p><p class="d">Chicken breast in a Malaysian inspired tomato and onion sauce, with steamed rice.</p></div>
         </article>
       </div>
     </section>
@@ -595,35 +357,19 @@ footer a { color:var(--head); }
       <div class="grid">
         <article class="card">
           <img src="images/margherita.webp" alt="Margherita" loading="lazy" width="560" height="560">
-          <div class="txt">
-            <h3>Margherita <span class="v" title="vegetarian">V</span></h3>
-            <p class="p">75 dhs</p>
-            <p class="d">Tomato sauce, mozzarella and basil cut from the garden.</p>
-          </div>
+          <div class="txt"><h3>Margherita <span class="tags"><svg class="ic" viewBox="0 0 100 100" role="img" aria-label="vegetarian"><title>vegetarian</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M82 14C82 52 64 76 26 82 22 48 42 20 82 14Z"/><path d="M26 82C36 64 50 48 70 30"/></g></svg></span></h3><p class="p">75 dhs</p><p class="d">Tomato sauce, mozzarella and basil cut from the garden.</p></div>
         </article>
         <article class="card">
           <img src="images/kefta_pizza.webp" alt="Minced Meat" loading="lazy" width="560" height="560">
-          <div class="txt">
-            <h3>Minced Meat</h3>
-            <p class="p">85 dhs</p>
-            <p class="d">Grilled minced meat with tomato sauce and mozzarella.</p>
-          </div>
+          <div class="txt"><h3>Minced Meat</h3><p class="p">85 dhs</p><p class="d">Grilled minced meat with tomato sauce and mozzarella.</p></div>
         </article>
         <article class="card">
           <img src="images/pizza_tuna.webp" alt="Tuna" loading="lazy" width="560" height="560">
-          <div class="txt">
-            <h3>Tuna</h3>
-            <p class="p">90 dhs</p>
-            <p class="d">Tuna, olives from Riad Mayo, tomato sauce and mozzarella.</p>
-          </div>
+          <div class="txt"><h3>Tuna</h3><p class="p">90 dhs</p><p class="d">Tuna, olives from Riad Mayo, tomato sauce and mozzarella.</p></div>
         </article>
         <article class="card">
           <img src="images/pizza_vegetarian.webp" alt="Vegetarian" loading="lazy" width="560" height="560">
-          <div class="txt">
-            <h3>Vegetarian <span class="v" title="vegetarian">V</span></h3>
-            <p class="p">80 dhs</p>
-            <p class="d">Roasted aubergine, courgette, onion and cherry tomato over tomato and mozzarella.</p>
-          </div>
+          <div class="txt"><h3>Vegetarian <span class="tags"><svg class="ic" viewBox="0 0 100 100" role="img" aria-label="vegetarian"><title>vegetarian</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M82 14C82 52 64 76 26 82 22 48 42 20 82 14Z"/><path d="M26 82C36 64 50 48 70 30"/></g></svg></span></h3><p class="p">80 dhs</p><p class="d">Roasted aubergine, courgette, onion and cherry tomato over tomato and mozzarella.</p></div>
         </article>
       </div>
     </section>
@@ -632,51 +378,27 @@ footer a { color:var(--head); }
       <div class="grid">
         <article class="card">
           <img src="images/bolognese.webp" alt="Bolognese" loading="lazy" width="560" height="560">
-          <div class="txt">
-            <h3>Bolognese</h3>
-            <p class="p">105 dhs</p>
-            <p class="d">Spaghetti in a hearty homemade bolognese, topped with parmesan.</p>
-          </div>
+          <div class="txt"><h3>Bolognese</h3><p class="p">105 dhs</p><p class="d">Spaghetti in a hearty homemade bolognese, topped with parmesan.</p></div>
         </article>
         <article class="card">
           <img src="images/creamy_chicken_mushroom.webp" alt="Creamy Chicken and Mushroom" loading="lazy" width="560" height="560">
-          <div class="txt">
-            <h3>Creamy Chicken and Mushroom <span class="v" title="vegetarian">V</span></h3>
-            <p class="p">90 dhs</p>
-            <p class="d">Penne and chicken coated in a rich, seasoned mushroom cream.</p><p class="add">add Chicken +15 dhs · Prawns +20 dhs</p>
-          </div>
+          <div class="txt"><h3>Creamy Chicken and Mushroom</h3><p class="p">90 dhs</p><p class="d">Penne and chicken coated in a rich, seasoned mushroom cream.</p><p class="add">add Chicken +15 dhs · Prawns +20 dhs</p></div>
         </article>
         <article class="card">
           <img src="images/creamy_vegetable.webp" alt="Creamy Vegetable" loading="lazy" width="560" height="560">
-          <div class="txt">
-            <h3>Creamy Vegetable <span class="v" title="vegetarian">V</span></h3>
-            <p class="p">100 dhs</p>
-            <p class="d">Penne and cooked vegetables in a creamy pink sauce, seasoned to perfection.</p><p class="add">add Chicken +15 dhs · Prawns +20 dhs</p>
-          </div>
+          <div class="txt"><h3>Creamy Vegetable <span class="tags"><svg class="ic" viewBox="0 0 100 100" role="img" aria-label="vegetarian"><title>vegetarian</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M82 14C82 52 64 76 26 82 22 48 42 20 82 14Z"/><path d="M26 82C36 64 50 48 70 30"/></g></svg></span></h3><p class="p">100 dhs</p><p class="d">Penne and cooked vegetables in a creamy pink sauce, seasoned to perfection.</p><p class="add">add Chicken +15 dhs · Prawns +20 dhs</p></div>
         </article>
         <article class="card">
           <img src="images/chicken_marinara.webp" alt="Chicken Marinara" loading="lazy" width="560" height="560">
-          <div class="txt">
-            <h3>Chicken Marinara</h3>
-            <p class="p">140 dhs</p>
-            <p class="d">Spaghetti in a marinara cooked slowly, under a whole grilled chicken breast, parmesan and basil.</p>
-          </div>
+          <div class="txt"><h3>Chicken Marinara</h3><p class="p">140 dhs</p><p class="d">Spaghetti in a marinara cooked slowly, under a whole grilled chicken breast, parmesan and basil.</p></div>
         </article>
         <article class="card">
           <img src="images/seafood_lemongrass.webp" alt="Seafood Lemongrass" loading="lazy" width="560" height="560">
-          <div class="txt">
-            <h3>Seafood Lemongrass</h3>
-            <p class="p">150 dhs</p>
-            <p class="d">A seafood medley in tomato sauce, infused with lemongrass from the garden, over spaghetti.</p>
-          </div>
+          <div class="txt"><h3>Seafood Lemongrass</h3><p class="p">150 dhs</p><p class="d">A seafood medley in tomato sauce, infused with lemongrass from the garden, over spaghetti.</p></div>
         </article>
         <article class="card">
           <img src="images/vegetable_pasta.webp" alt="Vegetable Pasta" loading="lazy" width="560" height="560">
-          <div class="txt">
-            <h3>Vegetable Pasta <span class="v" title="vegetarian">V</span></h3>
-            <p class="p">80 dhs</p>
-            <p class="d">Linguine with grilled peppers, onions, garlic and parmesan. Smoky, caramelised and savoury.</p>
-          </div>
+          <div class="txt"><h3>Vegetable Pasta <span class="tags"><svg class="ic" viewBox="0 0 100 100" role="img" aria-label="vegetarian"><title>vegetarian</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M82 14C82 52 64 76 26 82 22 48 42 20 82 14Z"/><path d="M26 82C36 64 50 48 70 30"/></g></svg></span></h3><p class="p">80 dhs</p><p class="d">Linguine with grilled peppers, onions, garlic and parmesan. Smoky, caramelised and savoury.</p></div>
         </article>
       </div>
     </section>
@@ -685,35 +407,19 @@ footer a { color:var(--head); }
       <div class="grid">
         <article class="card">
           <img src="images/mhalabia.webp" alt="Mhalabia" loading="lazy" width="560" height="560">
-          <div class="txt">
-            <h3>Mhalabia <span class="v" title="vegetarian">V</span></h3>
-            <p class="p">60 dhs</p>
-            <p class="d">A rich, creamy milk pudding under chocolate sauce.</p>
-          </div>
+          <div class="txt"><h3>Mhalabia <span class="tags"><svg class="ic" viewBox="0 0 100 100" role="img" aria-label="vegetarian"><title>vegetarian</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M82 14C82 52 64 76 26 82 22 48 42 20 82 14Z"/><path d="M26 82C36 64 50 48 70 30"/></g></svg></span></h3><p class="p">60 dhs</p><p class="d">A rich, creamy milk pudding under chocolate sauce.</p></div>
         </article>
         <article class="card">
           <img src="images/sweet_spring_rolls.webp" alt="Sweet Spring Rolls" loading="lazy" width="560" height="560">
-          <div class="txt">
-            <h3>Sweet Spring Rolls <span class="v" title="vegetarian">V</span></h3>
-            <p class="p">50 dhs</p>
-            <p class="d">Hot rolls of sweetened cinnamon rice and almond, glazed with honey and scattered with chopped almonds.</p>
-          </div>
+          <div class="txt"><h3>Sweet Spring Rolls <span class="tags"><svg class="ic" viewBox="0 0 100 100" role="img" aria-label="vegetarian"><title>vegetarian</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M82 14C82 52 64 76 26 82 22 48 42 20 82 14Z"/><path d="M26 82C36 64 50 48 70 30"/></g></svg><svg class="ic" viewBox="0 0 100 100" role="img" aria-label="contains nuts"><title>contains nuts</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M50 8C70 26 76 50 66 70 60 82 40 82 34 70 24 50 30 26 50 8Z"/></g></svg></span></h3><p class="p">50 dhs</p><p class="d">Hot rolls of sweetened cinnamon rice and almond, glazed with honey and scattered with chopped almonds.</p></div>
         </article>
         <article class="card">
           <img src="images/fruit_salad.webp" alt="Fruit Salad" loading="lazy" width="560" height="560">
-          <div class="txt">
-            <h3>Fruit Salad <span class="v" title="vegetarian">V</span></h3>
-            <p class="p">60 dhs</p>
-            <p class="d">Fresh fruit, chopped and enriched with a sweet juice.</p>
-          </div>
+          <div class="txt"><h3>Fruit Salad <span class="tags"><svg class="ic" viewBox="0 0 100 100" role="img" aria-label="vegetarian"><title>vegetarian</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M82 14C82 52 64 76 26 82 22 48 42 20 82 14Z"/><path d="M26 82C36 64 50 48 70 30"/></g></svg><svg class="ic" viewBox="0 0 100 100" role="img" aria-label="vegan"><title>vegan</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M50 92V44"/><path d="M50 48C50 28 38 16 16 16 16 38 28 50 50 48Z"/><path d="M50 62C50 44 62 32 84 32 84 54 72 64 50 62Z"/></g></svg><svg class="ic" viewBox="0 0 100 100" role="img" aria-label="no gluten ingredients"><title>no gluten ingredients</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M50 90V34"/><path d="M50 48C38 48 30 40 30 26 44 26 50 34 50 48Z"/><path d="M50 48C62 48 70 40 70 26 56 26 50 34 50 48Z"/><path d="M50 70C38 70 30 62 30 48 44 48 50 56 50 70Z"/><path d="M50 70C62 70 70 62 70 48 56 48 50 56 50 70Z"/><path d="M14 92 88 12"/></g></svg></span></h3><p class="p">60 dhs</p><p class="d">Fresh fruit, chopped and enriched with a sweet juice.</p></div>
         </article>
         <article class="card">
           <img src="images/flan.webp" alt="Flan" loading="lazy" width="560" height="560">
-          <div class="txt">
-            <h3>Flan <span class="v" title="vegetarian">V</span></h3>
-            <p class="p">45 dhs</p>
-            <p class="d">A smooth caramel custard, topped with caramelised apple.</p>
-          </div>
+          <div class="txt"><h3>Flan <span class="tags"><svg class="ic" viewBox="0 0 100 100" role="img" aria-label="vegetarian"><title>vegetarian</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M82 14C82 52 64 76 26 82 22 48 42 20 82 14Z"/><path d="M26 82C36 64 50 48 70 30"/></g></svg><svg class="ic" viewBox="0 0 100 100" role="img" aria-label="no gluten ingredients"><title>no gluten ingredients</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M50 90V34"/><path d="M50 48C38 48 30 40 30 26 44 26 50 34 50 48Z"/><path d="M50 48C62 48 70 40 70 26 56 26 50 34 50 48Z"/><path d="M50 70C38 70 30 62 30 48 44 48 50 56 50 70Z"/><path d="M50 70C62 70 70 62 70 48 56 48 50 56 50 70Z"/><path d="M14 92 88 12"/></g></svg></span></h3><p class="p">45 dhs</p><p class="d">A smooth caramel custard, topped with caramelised apple.</p></div>
         </article>
       </div>
     </section>
@@ -723,35 +429,19 @@ footer a { color:var(--head); }
       <div class="grid">
         <article class="card">
           <img src="images/orange_juice.webp" alt="Orange Juice" loading="lazy" width="560" height="560">
-          <div class="txt">
-            <h3>Orange Juice</h3>
-            <p class="p">40 dhs</p>
-            <p class="d">Pressed to order. High in vitamin C.</p>
-          </div>
+          <div class="txt"><h3>Orange Juice <span class="tags"><svg class="ic" viewBox="0 0 100 100" role="img" aria-label="vegetarian"><title>vegetarian</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M82 14C82 52 64 76 26 82 22 48 42 20 82 14Z"/><path d="M26 82C36 64 50 48 70 30"/></g></svg><svg class="ic" viewBox="0 0 100 100" role="img" aria-label="vegan"><title>vegan</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M50 92V44"/><path d="M50 48C50 28 38 16 16 16 16 38 28 50 50 48Z"/><path d="M50 62C50 44 62 32 84 32 84 54 72 64 50 62Z"/></g></svg><svg class="ic" viewBox="0 0 100 100" role="img" aria-label="no gluten ingredients"><title>no gluten ingredients</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M50 90V34"/><path d="M50 48C38 48 30 40 30 26 44 26 50 34 50 48Z"/><path d="M50 48C62 48 70 40 70 26 56 26 50 34 50 48Z"/><path d="M50 70C38 70 30 62 30 48 44 48 50 56 50 70Z"/><path d="M50 70C62 70 70 62 70 48 56 48 50 56 50 70Z"/><path d="M14 92 88 12"/></g></svg></span></h3><p class="p">40 dhs</p><p class="d">Pressed to order. High in vitamin C.</p></div>
         </article>
         <article class="card">
           <img src="images/carrot_juice.webp" alt="Carrot Juice" loading="lazy" width="560" height="560">
-          <div class="txt">
-            <h3>Carrot Juice</h3>
-            <p class="p">40 dhs</p>
-            <p class="d">Pressed to order. Rich in carotene.</p>
-          </div>
+          <div class="txt"><h3>Carrot Juice <span class="tags"><svg class="ic" viewBox="0 0 100 100" role="img" aria-label="vegetarian"><title>vegetarian</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M82 14C82 52 64 76 26 82 22 48 42 20 82 14Z"/><path d="M26 82C36 64 50 48 70 30"/></g></svg><svg class="ic" viewBox="0 0 100 100" role="img" aria-label="vegan"><title>vegan</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M50 92V44"/><path d="M50 48C50 28 38 16 16 16 16 38 28 50 50 48Z"/><path d="M50 62C50 44 62 32 84 32 84 54 72 64 50 62Z"/></g></svg><svg class="ic" viewBox="0 0 100 100" role="img" aria-label="no gluten ingredients"><title>no gluten ingredients</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M50 90V34"/><path d="M50 48C38 48 30 40 30 26 44 26 50 34 50 48Z"/><path d="M50 48C62 48 70 40 70 26 56 26 50 34 50 48Z"/><path d="M50 70C38 70 30 62 30 48 44 48 50 56 50 70Z"/><path d="M50 70C62 70 70 62 70 48 56 48 50 56 50 70Z"/><path d="M14 92 88 12"/></g></svg></span></h3><p class="p">40 dhs</p><p class="d">Pressed to order. Rich in carotene.</p></div>
         </article>
         <article class="card">
           <img src="images/cucumber_juice.webp" alt="Cucumber Juice" loading="lazy" width="560" height="560">
-          <div class="txt">
-            <h3>Cucumber Juice</h3>
-            <p class="p">40 dhs</p>
-            <p class="d">Pressed to order. Light and hydrating.</p>
-          </div>
+          <div class="txt"><h3>Cucumber Juice <span class="tags"><svg class="ic" viewBox="0 0 100 100" role="img" aria-label="vegetarian"><title>vegetarian</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M82 14C82 52 64 76 26 82 22 48 42 20 82 14Z"/><path d="M26 82C36 64 50 48 70 30"/></g></svg><svg class="ic" viewBox="0 0 100 100" role="img" aria-label="vegan"><title>vegan</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M50 92V44"/><path d="M50 48C50 28 38 16 16 16 16 38 28 50 50 48Z"/><path d="M50 62C50 44 62 32 84 32 84 54 72 64 50 62Z"/></g></svg><svg class="ic" viewBox="0 0 100 100" role="img" aria-label="no gluten ingredients"><title>no gluten ingredients</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M50 90V34"/><path d="M50 48C38 48 30 40 30 26 44 26 50 34 50 48Z"/><path d="M50 48C62 48 70 40 70 26 56 26 50 34 50 48Z"/><path d="M50 70C38 70 30 62 30 48 44 48 50 56 50 70Z"/><path d="M50 70C62 70 70 62 70 48 56 48 50 56 50 70Z"/><path d="M14 92 88 12"/></g></svg></span></h3><p class="p">40 dhs</p><p class="d">Pressed to order. Light and hydrating.</p></div>
         </article>
         <article class="card">
           <img src="images/lemon_juice.webp" alt="Lemon Juice" loading="lazy" width="560" height="560">
-          <div class="txt">
-            <h3>Lemon Juice</h3>
-            <p class="p">40 dhs</p>
-            <p class="d">Pressed to order. Sharp, cooling, high in vitamin C.</p>
-          </div>
+          <div class="txt"><h3>Lemon Juice <span class="tags"><svg class="ic" viewBox="0 0 100 100" role="img" aria-label="vegetarian"><title>vegetarian</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M82 14C82 52 64 76 26 82 22 48 42 20 82 14Z"/><path d="M26 82C36 64 50 48 70 30"/></g></svg><svg class="ic" viewBox="0 0 100 100" role="img" aria-label="vegan"><title>vegan</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M50 92V44"/><path d="M50 48C50 28 38 16 16 16 16 38 28 50 50 48Z"/><path d="M50 62C50 44 62 32 84 32 84 54 72 64 50 62Z"/></g></svg><svg class="ic" viewBox="0 0 100 100" role="img" aria-label="no gluten ingredients"><title>no gluten ingredients</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M50 90V34"/><path d="M50 48C38 48 30 40 30 26 44 26 50 34 50 48Z"/><path d="M50 48C62 48 70 40 70 26 56 26 50 34 50 48Z"/><path d="M50 70C38 70 30 62 30 48 44 48 50 56 50 70Z"/><path d="M50 70C62 70 70 62 70 48 56 48 50 56 50 70Z"/><path d="M14 92 88 12"/></g></svg></span></h3><p class="p">40 dhs</p><p class="d">Pressed to order. Sharp, cooling, high in vitamin C.</p></div>
         </article>
       </div>
     </section>
@@ -760,35 +450,19 @@ footer a { color:var(--head); }
       <div class="grid">
         <article class="card">
           <img src="images/first_light.webp" alt="First Light" loading="lazy" width="560" height="560">
-          <div class="txt">
-            <h3>First Light</h3>
-            <p class="p">40 dhs</p>
-            <p class="d">Lemon, ginger, mint and honey. Ginger to settle, honey to soothe.</p>
-          </div>
+          <div class="txt"><h3>First Light <span class="tags"><svg class="ic" viewBox="0 0 100 100" role="img" aria-label="vegetarian"><title>vegetarian</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M82 14C82 52 64 76 26 82 22 48 42 20 82 14Z"/><path d="M26 82C36 64 50 48 70 30"/></g></svg><svg class="ic" viewBox="0 0 100 100" role="img" aria-label="no gluten ingredients"><title>no gluten ingredients</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M50 90V34"/><path d="M50 48C38 48 30 40 30 26 44 26 50 34 50 48Z"/><path d="M50 48C62 48 70 40 70 26 56 26 50 34 50 48Z"/><path d="M50 70C38 70 30 62 30 48 44 48 50 56 50 70Z"/><path d="M50 70C62 70 70 62 70 48 56 48 50 56 50 70Z"/><path d="M14 92 88 12"/></g></svg></span></h3><p class="p">40 dhs</p><p class="d">Lemon, ginger, mint and honey. Ginger to settle, honey to soothe.</p></div>
         </article>
         <article class="card">
           <img src="images/golden_hour.webp" alt="Golden Hour" loading="lazy" width="560" height="560">
-          <div class="txt">
-            <h3>Golden Hour</h3>
-            <p class="p">40 dhs</p>
-            <p class="d">Orange, lemon, ginger and honey. Vitamin C with warming ginger.</p>
-          </div>
+          <div class="txt"><h3>Golden Hour <span class="tags"><svg class="ic" viewBox="0 0 100 100" role="img" aria-label="vegetarian"><title>vegetarian</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M82 14C82 52 64 76 26 82 22 48 42 20 82 14Z"/><path d="M26 82C36 64 50 48 70 30"/></g></svg><svg class="ic" viewBox="0 0 100 100" role="img" aria-label="no gluten ingredients"><title>no gluten ingredients</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M50 90V34"/><path d="M50 48C38 48 30 40 30 26 44 26 50 34 50 48Z"/><path d="M50 48C62 48 70 40 70 26 56 26 50 34 50 48Z"/><path d="M50 70C38 70 30 62 30 48 44 48 50 56 50 70Z"/><path d="M50 70C62 70 70 62 70 48 56 48 50 56 50 70Z"/><path d="M14 92 88 12"/></g></svg></span></h3><p class="p">40 dhs</p><p class="d">Orange, lemon, ginger and honey. Vitamin C with warming ginger.</p></div>
         </article>
         <article class="card">
           <img src="images/desert_sun.webp" alt="Desert Sun" loading="lazy" width="560" height="560">
-          <div class="txt">
-            <h3>Desert Sun</h3>
-            <p class="p">40 dhs</p>
-            <p class="d">Carrot, orange and honey. Carotene and vitamin C.</p>
-          </div>
+          <div class="txt"><h3>Desert Sun <span class="tags"><svg class="ic" viewBox="0 0 100 100" role="img" aria-label="vegetarian"><title>vegetarian</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M82 14C82 52 64 76 26 82 22 48 42 20 82 14Z"/><path d="M26 82C36 64 50 48 70 30"/></g></svg><svg class="ic" viewBox="0 0 100 100" role="img" aria-label="no gluten ingredients"><title>no gluten ingredients</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M50 90V34"/><path d="M50 48C38 48 30 40 30 26 44 26 50 34 50 48Z"/><path d="M50 48C62 48 70 40 70 26 56 26 50 34 50 48Z"/><path d="M50 70C38 70 30 62 30 48 44 48 50 56 50 70Z"/><path d="M50 70C62 70 70 62 70 48 56 48 50 56 50 70Z"/><path d="M14 92 88 12"/></g></svg></span></h3><p class="p">40 dhs</p><p class="d">Carrot, orange and honey. Carotene and vitamin C.</p></div>
         </article>
         <article class="card">
           <img src="images/green_juice.webp" alt="Cool Shade" loading="lazy" width="560" height="560">
-          <div class="txt">
-            <h3>Cool Shade</h3>
-            <p class="p">40 dhs</p>
-            <p class="d">Cucumber, mint, thyme and honey. Cooling and hydrating.</p>
-          </div>
+          <div class="txt"><h3>Cool Shade <span class="tags"><svg class="ic" viewBox="0 0 100 100" role="img" aria-label="vegetarian"><title>vegetarian</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M82 14C82 52 64 76 26 82 22 48 42 20 82 14Z"/><path d="M26 82C36 64 50 48 70 30"/></g></svg><svg class="ic" viewBox="0 0 100 100" role="img" aria-label="no gluten ingredients"><title>no gluten ingredients</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M50 90V34"/><path d="M50 48C38 48 30 40 30 26 44 26 50 34 50 48Z"/><path d="M50 48C62 48 70 40 70 26 56 26 50 34 50 48Z"/><path d="M50 70C38 70 30 62 30 48 44 48 50 56 50 70Z"/><path d="M50 70C62 70 70 62 70 48 56 48 50 56 50 70Z"/><path d="M14 92 88 12"/></g></svg></span></h3><p class="p">40 dhs</p><p class="d">Cucumber, mint, thyme and honey. Cooling and hydrating.</p></div>
         </article>
       </div>
     </section>
@@ -797,51 +471,27 @@ footer a { color:var(--head); }
       <div class="grid">
         <article class="card">
           <img src="images/coca_cola.webp" alt="Coca Cola" loading="lazy" width="560" height="560">
-          <div class="txt">
-            <h3>Coca Cola</h3>
-            <p class="p">25 dhs</p>
-            
-          </div>
+          <div class="txt"><h3>Coca Cola <span class="tags"><svg class="ic" viewBox="0 0 100 100" role="img" aria-label="vegetarian"><title>vegetarian</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M82 14C82 52 64 76 26 82 22 48 42 20 82 14Z"/><path d="M26 82C36 64 50 48 70 30"/></g></svg><svg class="ic" viewBox="0 0 100 100" role="img" aria-label="vegan"><title>vegan</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M50 92V44"/><path d="M50 48C50 28 38 16 16 16 16 38 28 50 50 48Z"/><path d="M50 62C50 44 62 32 84 32 84 54 72 64 50 62Z"/></g></svg><svg class="ic" viewBox="0 0 100 100" role="img" aria-label="no gluten ingredients"><title>no gluten ingredients</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M50 90V34"/><path d="M50 48C38 48 30 40 30 26 44 26 50 34 50 48Z"/><path d="M50 48C62 48 70 40 70 26 56 26 50 34 50 48Z"/><path d="M50 70C38 70 30 62 30 48 44 48 50 56 50 70Z"/><path d="M50 70C62 70 70 62 70 48 56 48 50 56 50 70Z"/><path d="M14 92 88 12"/></g></svg></span></h3><p class="p">25 dhs</p></div>
         </article>
         <article class="card">
           <img src="images/coke_zero.webp" alt="Coca Cola Zero" loading="lazy" width="560" height="560">
-          <div class="txt">
-            <h3>Coca Cola Zero</h3>
-            <p class="p">25 dhs</p>
-            
-          </div>
+          <div class="txt"><h3>Coca Cola Zero <span class="tags"><svg class="ic" viewBox="0 0 100 100" role="img" aria-label="vegetarian"><title>vegetarian</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M82 14C82 52 64 76 26 82 22 48 42 20 82 14Z"/><path d="M26 82C36 64 50 48 70 30"/></g></svg><svg class="ic" viewBox="0 0 100 100" role="img" aria-label="vegan"><title>vegan</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M50 92V44"/><path d="M50 48C50 28 38 16 16 16 16 38 28 50 50 48Z"/><path d="M50 62C50 44 62 32 84 32 84 54 72 64 50 62Z"/></g></svg><svg class="ic" viewBox="0 0 100 100" role="img" aria-label="no gluten ingredients"><title>no gluten ingredients</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M50 90V34"/><path d="M50 48C38 48 30 40 30 26 44 26 50 34 50 48Z"/><path d="M50 48C62 48 70 40 70 26 56 26 50 34 50 48Z"/><path d="M50 70C38 70 30 62 30 48 44 48 50 56 50 70Z"/><path d="M50 70C62 70 70 62 70 48 56 48 50 56 50 70Z"/><path d="M14 92 88 12"/></g></svg></span></h3><p class="p">25 dhs</p></div>
         </article>
         <article class="card">
           <img src="images/sprite.webp" alt="Sprite" loading="lazy" width="560" height="560">
-          <div class="txt">
-            <h3>Sprite</h3>
-            <p class="p">25 dhs</p>
-            
-          </div>
+          <div class="txt"><h3>Sprite <span class="tags"><svg class="ic" viewBox="0 0 100 100" role="img" aria-label="vegetarian"><title>vegetarian</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M82 14C82 52 64 76 26 82 22 48 42 20 82 14Z"/><path d="M26 82C36 64 50 48 70 30"/></g></svg><svg class="ic" viewBox="0 0 100 100" role="img" aria-label="vegan"><title>vegan</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M50 92V44"/><path d="M50 48C50 28 38 16 16 16 16 38 28 50 50 48Z"/><path d="M50 62C50 44 62 32 84 32 84 54 72 64 50 62Z"/></g></svg><svg class="ic" viewBox="0 0 100 100" role="img" aria-label="no gluten ingredients"><title>no gluten ingredients</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M50 90V34"/><path d="M50 48C38 48 30 40 30 26 44 26 50 34 50 48Z"/><path d="M50 48C62 48 70 40 70 26 56 26 50 34 50 48Z"/><path d="M50 70C38 70 30 62 30 48 44 48 50 56 50 70Z"/><path d="M50 70C62 70 70 62 70 48 56 48 50 56 50 70Z"/><path d="M14 92 88 12"/></g></svg></span></h3><p class="p">25 dhs</p></div>
         </article>
         <article class="card">
           <img src="images/schweppes.webp" alt="Schweppes Tonic (1L)" loading="lazy" width="560" height="560">
-          <div class="txt">
-            <h3>Schweppes Tonic (1L)</h3>
-            <p class="p">25 dhs</p>
-            
-          </div>
+          <div class="txt"><h3>Schweppes Tonic (1L) <span class="tags"><svg class="ic" viewBox="0 0 100 100" role="img" aria-label="vegetarian"><title>vegetarian</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M82 14C82 52 64 76 26 82 22 48 42 20 82 14Z"/><path d="M26 82C36 64 50 48 70 30"/></g></svg><svg class="ic" viewBox="0 0 100 100" role="img" aria-label="vegan"><title>vegan</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M50 92V44"/><path d="M50 48C50 28 38 16 16 16 16 38 28 50 50 48Z"/><path d="M50 62C50 44 62 32 84 32 84 54 72 64 50 62Z"/></g></svg><svg class="ic" viewBox="0 0 100 100" role="img" aria-label="no gluten ingredients"><title>no gluten ingredients</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M50 90V34"/><path d="M50 48C38 48 30 40 30 26 44 26 50 34 50 48Z"/><path d="M50 48C62 48 70 40 70 26 56 26 50 34 50 48Z"/><path d="M50 70C38 70 30 62 30 48 44 48 50 56 50 70Z"/><path d="M50 70C62 70 70 62 70 48 56 48 50 56 50 70Z"/><path d="M14 92 88 12"/></g></svg></span></h3><p class="p">25 dhs</p></div>
         </article>
         <article class="card">
           <img src="images/sparkling_water.webp" alt="Bottle of Sparkling Water (1L)" loading="lazy" width="560" height="560">
-          <div class="txt">
-            <h3>Bottle of Sparkling Water (1L)</h3>
-            <p class="p">20 dhs</p>
-            
-          </div>
+          <div class="txt"><h3>Bottle of Sparkling Water (1L) <span class="tags"><svg class="ic" viewBox="0 0 100 100" role="img" aria-label="vegetarian"><title>vegetarian</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M82 14C82 52 64 76 26 82 22 48 42 20 82 14Z"/><path d="M26 82C36 64 50 48 70 30"/></g></svg><svg class="ic" viewBox="0 0 100 100" role="img" aria-label="vegan"><title>vegan</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M50 92V44"/><path d="M50 48C50 28 38 16 16 16 16 38 28 50 50 48Z"/><path d="M50 62C50 44 62 32 84 32 84 54 72 64 50 62Z"/></g></svg><svg class="ic" viewBox="0 0 100 100" role="img" aria-label="no gluten ingredients"><title>no gluten ingredients</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M50 90V34"/><path d="M50 48C38 48 30 40 30 26 44 26 50 34 50 48Z"/><path d="M50 48C62 48 70 40 70 26 56 26 50 34 50 48Z"/><path d="M50 70C38 70 30 62 30 48 44 48 50 56 50 70Z"/><path d="M50 70C62 70 70 62 70 48 56 48 50 56 50 70Z"/><path d="M14 92 88 12"/></g></svg></span></h3><p class="p">20 dhs</p></div>
         </article>
         <article class="card">
           <img src="images/still_water.webp" alt="Bottle of Still Water (1L)" loading="lazy" width="560" height="560">
-          <div class="txt">
-            <h3>Bottle of Still Water (1L)</h3>
-            <p class="p">20 dhs</p>
-            
-          </div>
+          <div class="txt"><h3>Bottle of Still Water (1L) <span class="tags"><svg class="ic" viewBox="0 0 100 100" role="img" aria-label="vegetarian"><title>vegetarian</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M82 14C82 52 64 76 26 82 22 48 42 20 82 14Z"/><path d="M26 82C36 64 50 48 70 30"/></g></svg><svg class="ic" viewBox="0 0 100 100" role="img" aria-label="vegan"><title>vegan</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M50 92V44"/><path d="M50 48C50 28 38 16 16 16 16 38 28 50 50 48Z"/><path d="M50 62C50 44 62 32 84 32 84 54 72 64 50 62Z"/></g></svg><svg class="ic" viewBox="0 0 100 100" role="img" aria-label="no gluten ingredients"><title>no gluten ingredients</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M50 90V34"/><path d="M50 48C38 48 30 40 30 26 44 26 50 34 50 48Z"/><path d="M50 48C62 48 70 40 70 26 56 26 50 34 50 48Z"/><path d="M50 70C38 70 30 62 30 48 44 48 50 56 50 70Z"/><path d="M50 70C62 70 70 62 70 48 56 48 50 56 50 70Z"/><path d="M14 92 88 12"/></g></svg></span></h3><p class="p">20 dhs</p></div>
         </article>
       </div>
     </section>
@@ -850,75 +500,44 @@ footer a { color:var(--head); }
       <div class="grid">
         <article class="card">
           <img src="images/mint_tea.webp" alt="Moroccan Mint Tea" loading="lazy" width="560" height="560">
-          <div class="txt">
-            <h3>Moroccan Mint Tea</h3>
-            <p class="p">20 dhs</p>
-            
-          </div>
+          <div class="txt"><h3>Moroccan Mint Tea <span class="tags"><svg class="ic" viewBox="0 0 100 100" role="img" aria-label="vegetarian"><title>vegetarian</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M82 14C82 52 64 76 26 82 22 48 42 20 82 14Z"/><path d="M26 82C36 64 50 48 70 30"/></g></svg><svg class="ic" viewBox="0 0 100 100" role="img" aria-label="vegan"><title>vegan</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M50 92V44"/><path d="M50 48C50 28 38 16 16 16 16 38 28 50 50 48Z"/><path d="M50 62C50 44 62 32 84 32 84 54 72 64 50 62Z"/></g></svg><svg class="ic" viewBox="0 0 100 100" role="img" aria-label="no gluten ingredients"><title>no gluten ingredients</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M50 90V34"/><path d="M50 48C38 48 30 40 30 26 44 26 50 34 50 48Z"/><path d="M50 48C62 48 70 40 70 26 56 26 50 34 50 48Z"/><path d="M50 70C38 70 30 62 30 48 44 48 50 56 50 70Z"/><path d="M50 70C62 70 70 62 70 48 56 48 50 56 50 70Z"/><path d="M14 92 88 12"/></g></svg></span></h3><p class="p">20 dhs</p></div>
         </article>
         <article class="card">
           <img src="images/lemongrass_tea.webp" alt="Lemongrass Tea" loading="lazy" width="560" height="560">
-          <div class="txt">
-            <h3>Lemongrass Tea</h3>
-            <p class="p">25 dhs</p>
-            
-          </div>
+          <div class="txt"><h3>Lemongrass Tea <span class="tags"><svg class="ic" viewBox="0 0 100 100" role="img" aria-label="vegetarian"><title>vegetarian</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M82 14C82 52 64 76 26 82 22 48 42 20 82 14Z"/><path d="M26 82C36 64 50 48 70 30"/></g></svg><svg class="ic" viewBox="0 0 100 100" role="img" aria-label="vegan"><title>vegan</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M50 92V44"/><path d="M50 48C50 28 38 16 16 16 16 38 28 50 50 48Z"/><path d="M50 62C50 44 62 32 84 32 84 54 72 64 50 62Z"/></g></svg><svg class="ic" viewBox="0 0 100 100" role="img" aria-label="no gluten ingredients"><title>no gluten ingredients</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M50 90V34"/><path d="M50 48C38 48 30 40 30 26 44 26 50 34 50 48Z"/><path d="M50 48C62 48 70 40 70 26 56 26 50 34 50 48Z"/><path d="M50 70C38 70 30 62 30 48 44 48 50 56 50 70Z"/><path d="M50 70C62 70 70 62 70 48 56 48 50 56 50 70Z"/><path d="M14 92 88 12"/></g></svg></span></h3><p class="p">25 dhs</p></div>
         </article>
         <article class="card">
           <img src="images/thyme_tea.webp" alt="Thyme Tea" loading="lazy" width="560" height="560">
-          <div class="txt">
-            <h3>Thyme Tea</h3>
-            <p class="p">25 dhs</p>
-            
-          </div>
+          <div class="txt"><h3>Thyme Tea <span class="tags"><svg class="ic" viewBox="0 0 100 100" role="img" aria-label="vegetarian"><title>vegetarian</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M82 14C82 52 64 76 26 82 22 48 42 20 82 14Z"/><path d="M26 82C36 64 50 48 70 30"/></g></svg><svg class="ic" viewBox="0 0 100 100" role="img" aria-label="vegan"><title>vegan</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M50 92V44"/><path d="M50 48C50 28 38 16 16 16 16 38 28 50 50 48Z"/><path d="M50 62C50 44 62 32 84 32 84 54 72 64 50 62Z"/></g></svg><svg class="ic" viewBox="0 0 100 100" role="img" aria-label="no gluten ingredients"><title>no gluten ingredients</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M50 90V34"/><path d="M50 48C38 48 30 40 30 26 44 26 50 34 50 48Z"/><path d="M50 48C62 48 70 40 70 26 56 26 50 34 50 48Z"/><path d="M50 70C38 70 30 62 30 48 44 48 50 56 50 70Z"/><path d="M50 70C62 70 70 62 70 48 56 48 50 56 50 70Z"/><path d="M14 92 88 12"/></g></svg></span></h3><p class="p">25 dhs</p></div>
         </article>
         <article class="card">
           <img src="images/rosemary_tea.webp" alt="Rosemary Tea" loading="lazy" width="560" height="560">
-          <div class="txt">
-            <h3>Rosemary Tea</h3>
-            <p class="p">25 dhs</p>
-            
-          </div>
+          <div class="txt"><h3>Rosemary Tea <span class="tags"><svg class="ic" viewBox="0 0 100 100" role="img" aria-label="vegetarian"><title>vegetarian</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M82 14C82 52 64 76 26 82 22 48 42 20 82 14Z"/><path d="M26 82C36 64 50 48 70 30"/></g></svg><svg class="ic" viewBox="0 0 100 100" role="img" aria-label="vegan"><title>vegan</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M50 92V44"/><path d="M50 48C50 28 38 16 16 16 16 38 28 50 50 48Z"/><path d="M50 62C50 44 62 32 84 32 84 54 72 64 50 62Z"/></g></svg><svg class="ic" viewBox="0 0 100 100" role="img" aria-label="no gluten ingredients"><title>no gluten ingredients</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M50 90V34"/><path d="M50 48C38 48 30 40 30 26 44 26 50 34 50 48Z"/><path d="M50 48C62 48 70 40 70 26 56 26 50 34 50 48Z"/><path d="M50 70C38 70 30 62 30 48 44 48 50 56 50 70Z"/><path d="M50 70C62 70 70 62 70 48 56 48 50 56 50 70Z"/><path d="M14 92 88 12"/></g></svg></span></h3><p class="p">25 dhs</p></div>
         </article>
         <article class="card">
           <img src="images/verbena_tea.webp" alt="Lemon Verbena Tea" loading="lazy" width="560" height="560">
-          <div class="txt">
-            <h3>Lemon Verbena Tea</h3>
-            <p class="p">25 dhs</p>
-            
-          </div>
+          <div class="txt"><h3>Lemon Verbena Tea <span class="tags"><svg class="ic" viewBox="0 0 100 100" role="img" aria-label="vegetarian"><title>vegetarian</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M82 14C82 52 64 76 26 82 22 48 42 20 82 14Z"/><path d="M26 82C36 64 50 48 70 30"/></g></svg><svg class="ic" viewBox="0 0 100 100" role="img" aria-label="vegan"><title>vegan</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M50 92V44"/><path d="M50 48C50 28 38 16 16 16 16 38 28 50 50 48Z"/><path d="M50 62C50 44 62 32 84 32 84 54 72 64 50 62Z"/></g></svg><svg class="ic" viewBox="0 0 100 100" role="img" aria-label="no gluten ingredients"><title>no gluten ingredients</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M50 90V34"/><path d="M50 48C38 48 30 40 30 26 44 26 50 34 50 48Z"/><path d="M50 48C62 48 70 40 70 26 56 26 50 34 50 48Z"/><path d="M50 70C38 70 30 62 30 48 44 48 50 56 50 70Z"/><path d="M50 70C62 70 70 62 70 48 56 48 50 56 50 70Z"/><path d="M14 92 88 12"/></g></svg></span></h3><p class="p">25 dhs</p></div>
         </article>
         <article class="card">
           <img src="images/espresso.webp" alt="Espresso" loading="lazy" width="560" height="560">
-          <div class="txt">
-            <h3>Espresso</h3>
-            <p class="p">30 dhs</p>
-            
-          </div>
+          <div class="txt"><h3>Espresso <span class="tags"><svg class="ic" viewBox="0 0 100 100" role="img" aria-label="vegetarian"><title>vegetarian</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M82 14C82 52 64 76 26 82 22 48 42 20 82 14Z"/><path d="M26 82C36 64 50 48 70 30"/></g></svg><svg class="ic" viewBox="0 0 100 100" role="img" aria-label="vegan"><title>vegan</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M50 92V44"/><path d="M50 48C50 28 38 16 16 16 16 38 28 50 50 48Z"/><path d="M50 62C50 44 62 32 84 32 84 54 72 64 50 62Z"/></g></svg><svg class="ic" viewBox="0 0 100 100" role="img" aria-label="no gluten ingredients"><title>no gluten ingredients</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M50 90V34"/><path d="M50 48C38 48 30 40 30 26 44 26 50 34 50 48Z"/><path d="M50 48C62 48 70 40 70 26 56 26 50 34 50 48Z"/><path d="M50 70C38 70 30 62 30 48 44 48 50 56 50 70Z"/><path d="M50 70C62 70 70 62 70 48 56 48 50 56 50 70Z"/><path d="M14 92 88 12"/></g></svg></span></h3><p class="p">30 dhs</p></div>
         </article>
         <article class="card">
           <img src="images/black_coffee.webp" alt="Black Coffee" loading="lazy" width="560" height="560">
-          <div class="txt">
-            <h3>Black Coffee</h3>
-            <p class="p">30 dhs</p>
-            
-          </div>
+          <div class="txt"><h3>Black Coffee <span class="tags"><svg class="ic" viewBox="0 0 100 100" role="img" aria-label="vegetarian"><title>vegetarian</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M82 14C82 52 64 76 26 82 22 48 42 20 82 14Z"/><path d="M26 82C36 64 50 48 70 30"/></g></svg><svg class="ic" viewBox="0 0 100 100" role="img" aria-label="vegan"><title>vegan</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M50 92V44"/><path d="M50 48C50 28 38 16 16 16 16 38 28 50 50 48Z"/><path d="M50 62C50 44 62 32 84 32 84 54 72 64 50 62Z"/></g></svg><svg class="ic" viewBox="0 0 100 100" role="img" aria-label="no gluten ingredients"><title>no gluten ingredients</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M50 90V34"/><path d="M50 48C38 48 30 40 30 26 44 26 50 34 50 48Z"/><path d="M50 48C62 48 70 40 70 26 56 26 50 34 50 48Z"/><path d="M50 70C38 70 30 62 30 48 44 48 50 56 50 70Z"/><path d="M50 70C62 70 70 62 70 48 56 48 50 56 50 70Z"/><path d="M14 92 88 12"/></g></svg></span></h3><p class="p">30 dhs</p></div>
         </article>
         <article class="card">
           <img src="images/coffee_milk.webp" alt="Coffee with Milk" loading="lazy" width="560" height="560">
-          <div class="txt">
-            <h3>Coffee with Milk</h3>
-            <p class="p">30 dhs</p>
-            <p class="d">Regular, almond or oat milk.</p>
-          </div>
+          <div class="txt"><h3>Coffee with Milk <span class="tags"><svg class="ic" viewBox="0 0 100 100" role="img" aria-label="vegetarian"><title>vegetarian</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M82 14C82 52 64 76 26 82 22 48 42 20 82 14Z"/><path d="M26 82C36 64 50 48 70 30"/></g></svg><svg class="ic" viewBox="0 0 100 100" role="img" aria-label="no gluten ingredients"><title>no gluten ingredients</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M50 90V34"/><path d="M50 48C38 48 30 40 30 26 44 26 50 34 50 48Z"/><path d="M50 48C62 48 70 40 70 26 56 26 50 34 50 48Z"/><path d="M50 70C38 70 30 62 30 48 44 48 50 56 50 70Z"/><path d="M50 70C62 70 70 62 70 48 56 48 50 56 50 70Z"/><path d="M14 92 88 12"/></g></svg></span></h3><p class="p">30 dhs</p><p class="d">Regular, almond or oat milk.</p></div>
         </article>
       </div>
     </section>
 </main>
 
 <footer>
-  <p><span style="border:1px solid var(--rule);border-radius:2px;padding:0 3px">V</span> vegetarian &nbsp;&middot;&nbsp; Prices in Moroccan dirhams</p>
-  <p><a href="menu.pdf">Download the menu as a PDF</a></p>
+  <p><svg class="ic key" viewBox="0 0 100 100" role="img" aria-label="vegetarian"><title>vegetarian</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M82 14C82 52 64 76 26 82 22 48 42 20 82 14Z"/><path d="M26 82C36 64 50 48 70 30"/></g></svg> vegetarian&nbsp;&nbsp;&middot;&nbsp;&nbsp;<svg class="ic key" viewBox="0 0 100 100" role="img" aria-label="vegan"><title>vegan</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M50 92V44"/><path d="M50 48C50 28 38 16 16 16 16 38 28 50 50 48Z"/><path d="M50 62C50 44 62 32 84 32 84 54 72 64 50 62Z"/></g></svg> vegan&nbsp;&nbsp;&middot;&nbsp;&nbsp;<svg class="ic key" viewBox="0 0 100 100" role="img" aria-label="no gluten ingredients"><title>no gluten ingredients</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M50 90V34"/><path d="M50 48C38 48 30 40 30 26 44 26 50 34 50 48Z"/><path d="M50 48C62 48 70 40 70 26 56 26 50 34 50 48Z"/><path d="M50 70C38 70 30 62 30 48 44 48 50 56 50 70Z"/><path d="M50 70C62 70 70 62 70 48 56 48 50 56 50 70Z"/><path d="M14 92 88 12"/></g></svg> no gluten ingredients&nbsp;&nbsp;&middot;&nbsp;&nbsp;<svg class="ic key" viewBox="0 0 100 100" role="img" aria-label="contains nuts"><title>contains nuts</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M50 8C70 26 76 50 66 70 60 82 40 82 34 70 24 50 30 26 50 8Z"/></g></svg> contains nuts</p>
+  <p class="warn">We are not a gluten free kitchen. Please tell us about any allergy when you order.</p>
+  <p>Prices in Moroccan dirhams &nbsp;&middot;&nbsp; <a href="menu.pdf">Download the menu as a PDF</a></p>
 </footer>
 
 </body>
