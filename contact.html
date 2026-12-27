@@ -130,6 +130,15 @@
       padding: 1.2rem 1.5rem;
       font-size: 0.9rem; color: #4a4540;
     }
+    .form-error {
+      display: none;
+      background: #f7ebe7;
+      border-left: 3px solid #b5503a;
+      padding: 1.2rem 1.5rem;
+      font-size: 0.9rem; color: #4a4540;
+    }
+    .form-error a { text-decoration: underline; }
+    .contact-submit:disabled { opacity: 0.6; cursor: default; }
 
     /* ── CONTACT DETAILS ── */
     .contact-details {
@@ -240,7 +249,12 @@
       <h2>We'd love to<br>hear from you</h2>
       <p>Whether you're planning an exclusive stay, a private event, or simply want to know more — our team is here to help.</p>
 
-      <form class="contact-form" id="contactForm" novalidate>
+      <!-- Messages sent here are collected by Netlify Forms and emailed to riadmayobio@gmail.com
+           (set up in Netlify: Forms > Form notifications > Email notification). -->
+      <form class="contact-form" id="contactForm" name="contact" method="POST" action="/" data-netlify="true" netlify-honeypot="bot-field" novalidate>
+        <input type="hidden" name="form-name" value="contact">
+        <input type="hidden" name="page-language" value="en">
+        <p hidden><label>Leave this empty: <input name="bot-field" autocomplete="off" tabindex="-1"></label></p>
         <div class="form-field">
           <label for="name">Your Name</label>
           <input type="text" id="name" name="name" placeholder="Full name" required>
@@ -254,9 +268,10 @@
           <textarea id="message" name="message" placeholder="Tell us about your enquiry — dates, group size, any special requests…" required></textarea>
         </div>
         <button type="submit" class="contact-submit">Send Enquiry</button>
-        <div class="form-success" id="formSuccess">
+        <div class="form-success" id="formSuccess" role="status">
           Thank you — we'll be in touch shortly.
         </div>
+        <div class="form-error" id="formError" role="alert">Sorry, we couldn't send your message just now. Please email us at <a href="mailto:riadmayobio@gmail.com">riadmayobio@gmail.com</a>.</div>
       </form>
     </div>
   </div>
@@ -322,15 +337,29 @@
   </footer>
 
   <script>
-    // Form submit — show success message
+    // Form submit — send the enquiry to Netlify Forms (which emails riadmayobio@gmail.com),
+    // and only show the thank-you message once it has really been sent.
     document.getElementById('contactForm').addEventListener('submit', function(e) {
       e.preventDefault();
-      var name = document.getElementById('name').value.trim();
-      var email = document.getElementById('email').value.trim();
-      var message = document.getElementById('message').value.trim();
-      if (!name || !email || !message) return;
-      this.querySelectorAll('input, textarea, button').forEach(function(el){ el.disabled = true; });
-      document.getElementById('formSuccess').style.display = 'block';
+      var form = this;
+      if (!form.checkValidity()) { form.reportValidity(); return; }
+      form.querySelector('input[name="page-language"]').value = document.documentElement.lang || 'en';
+      var button = form.querySelector('button[type="submit"]');
+      var error = document.getElementById('formError');
+      error.style.display = 'none';
+      button.disabled = true;
+      fetch('/', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+        body: new URLSearchParams(new FormData(form)).toString()
+      }).then(function(res) {
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        form.querySelectorAll('input, textarea, button').forEach(function(el){ el.disabled = true; });
+        document.getElementById('formSuccess').style.display = 'block';
+      }).catch(function() {
+        button.disabled = false;
+        error.style.display = 'block';
+      });
     });
 
     document.getElementById('langBtn').addEventListener('click', function(e) {
