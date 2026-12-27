@@ -13,7 +13,7 @@
 (function () {
   'use strict';
 
-  var VERSION = '5';                      // bump when a .json file changes
+  var VERSION = '6';                      // bump when a .json file changes
   var STORE = 'rm-lang';
   var LANGS = { en: 'EN', ms: 'MS', fr: 'FR', de: 'DE', es: 'ES', ja: 'JA' };
   var ATTRS = ['alt', 'title', 'placeholder', 'aria-label'];
@@ -133,6 +133,7 @@
       });
       current = lang;
       syncUi(lang);
+      document.dispatchEvent(new CustomEvent('rm-lang', { detail: lang }));
       document.documentElement.classList.remove('i18n-pending');
     };
     if (lang === 'en') return done(null);
