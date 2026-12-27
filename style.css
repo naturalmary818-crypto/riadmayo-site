@@ -418,3 +418,10 @@ footer { background: #111110; color: rgba(255,255,255,0.55); padding: 5.5rem 6% 
   .nav-cta { display: none; }
   .nav-hamburger { display: flex; }
 }
+
+/* Longer labels in German, French and Spanish need the hamburger menu a little sooner. */
+@media (max-width: 1270px) {
+  html:lang(de) .nav-links, html:lang(fr) .nav-links, html:lang(es) .nav-links,
+  html:lang(de) .nav-cta,   html:lang(fr) .nav-cta,   html:lang(es) .nav-cta { display: none; }
+  html:lang(de) .nav-hamburger, html:lang(fr) .nav-hamburger, html:lang(es) .nav-hamburger { display: flex; }
+}

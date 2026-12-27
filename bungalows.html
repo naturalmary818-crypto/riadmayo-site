@@ -74,9 +74,10 @@
       .private-note { padding: 3rem 5%; }
     }
   </style>
-  <style>.goog-te-banner-frame{display:none!important;}body{top:0!important;}.goog-te-gadget-icon,.goog-logo-link{display:none!important;}</style>
-  <script>function googleTranslateElementInit(){new google.translate.TranslateElement({pageLanguage:'en',includedLanguages:'ms,fr,de,es,ja',autoDisplay:false},'google_translate_element');}</script>
-  <script src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+  <!-- Translations: hand-written, see /i18n/i18n.js -->
+  <style>html.i18n-pending body{opacity:0}body{transition:opacity .15s}</style>
+  <script>(function(){try{var l=new URLSearchParams(location.search).get('lang')||localStorage.getItem('rm-lang');if(/^(ms|fr|de|es|ja)$/.test(l)){document.documentElement.classList.add('i18n-pending');setTimeout(function(){document.documentElement.classList.remove('i18n-pending')},3000)}}catch(e){}})()</script>
+  <script src="/i18n/i18n.js" defer></script>
 </head>
 <body>
 
@@ -300,22 +301,6 @@
   </footer>
 
   <script>
-    function setLanguage(code, label) {
-      document.getElementById('currentLang').textContent = label;
-      document.querySelectorAll('#langDropdown button').forEach(function(b){ b.classList.remove('active-lang'); });
-      if (event && event.target) event.target.classList.add('active-lang');
-      var sel = document.getElementById('langSelector');
-      if (sel) sel.classList.remove('open');
-      if (code === 'en') {
-        document.cookie = 'googtrans=; expires=Thu, 01 Jan 1970 00:00:00 UTC; path=/;';
-        document.cookie = 'googtrans=; expires=Thu, 01 Jan 1970 00:00:00 UTC; path=/; domain=.' + location.hostname;
-      } else {
-        var v = '/en/' + code;
-        document.cookie = 'googtrans=' + v + '; path=/';
-        document.cookie = 'googtrans=' + v + '; path=/; domain=.' + location.hostname;
-      }
-      location.reload();
-    }
     document.getElementById('langBtn').addEventListener('click', function(e) {
       e.stopPropagation();
       document.getElementById('langSelector').classList.toggle('open');
