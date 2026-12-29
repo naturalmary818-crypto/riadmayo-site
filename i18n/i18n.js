@@ -13,7 +13,7 @@
 (function () {
   'use strict';
 
-  var VERSION = '9';                      // bump when a .json file changes
+  var VERSION = '10';                      // bump when a .json file changes
   var STORE = 'rm-lang';
   var LANGS = { en: 'EN', ms: 'MS', fr: 'FR', de: 'DE', es: 'ES', it: 'IT', nl: 'NL', ja: 'JA' };
   var ATTRS = ['alt', 'title', 'placeholder', 'aria-label'];
