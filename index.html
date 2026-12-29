@@ -191,10 +191,24 @@
         "email": "riadmayobio@gmail.com",
         "address": {
           "@type": "PostalAddress",
-          "streetAddress": "Sidi Abdallah Ghiat",
-          "addressRegion": "Ourika Valley",
+          "streetAddress": "Douar Ait Bounit, Ourika Valley",
+          "addressLocality": "Sidi Abdallah Ghiat",
+          "addressRegion": "Marrakesh-Safi",
+          "postalCode": "40000",
           "addressCountry": "MA"
         },
+        "geo": {"@type": "GeoCoordinates", "latitude": 31.4665422, "longitude": -7.8317089},
+        "hasMap": "https://www.google.com/maps?cid=5942578658053490496",
+        "numberOfRooms": 8,
+        "amenityFeature": [
+          {"@type": "LocationFeatureSpecification", "name": "Private swimming pool", "value": true},
+          {"@type": "LocationFeatureSpecification", "name": "Hammam and massage", "value": true},
+          {"@type": "LocationFeatureSpecification", "name": "Airport shuttle", "value": true},
+          {"@type": "LocationFeatureSpecification", "name": "Rooftop terraces", "value": true},
+          {"@type": "LocationFeatureSpecification", "name": "Private chef", "value": true},
+          {"@type": "LocationFeatureSpecification", "name": "Pickleball and basketball court", "value": true},
+          {"@type": "LocationFeatureSpecification", "name": "Gardens and olive grove", "value": true}
+        ],
         "checkinTime": "15:00",
         "checkoutTime": "11:00",
         "sameAs": ["https://www.instagram.com/riadmayo/"]
@@ -207,7 +221,7 @@
 
   <!-- NAV -->
   <nav id="nav" class="solid">
-    <div class="nav-logo"><a href="index.html"><img src="https://iwzpn3cjaz6ya.ok.kimi.link/logo-transparent.png" alt="Riad Mayo"></a></div>
+    <div class="nav-logo"><a href="index.html"><img src="/logo-transparent.png" alt="Riad Mayo"></a></div>
     <div class="nav-links">
       <a href="index.html" class="active">The Estate</a>
       <a href="rooms.html">The Riad</a>
@@ -268,7 +282,7 @@
 
   <!-- HERO -->
   <section class="hero">
-    <div class="hero-img"><img src="/riad-main-picture.png" alt="Riad Mayo & Bungalows"></div>
+    <div class="hero-img"><img src="/riad-main-picture-web.jpg" alt="Riad Mayo & Bungalows"></div>
     <div class="hero-overlay"></div>
     <div class="hero-content">
       <p class="hero-loc">Ourika Valley &nbsp;·&nbsp; Morocco &nbsp;·&nbsp; 45 min from Marrakesh</p>
@@ -297,7 +311,7 @@
         </div>
         <div class="intro-video">
           <div style="position:relative;width:100%;aspect-ratio:16/9;overflow:hidden;border-radius:10px;box-shadow:0 4px 28px rgba(0,0,0,0.12);">
-            <video autoplay loop muted playsinline
+            <video data-autoplay loop muted playsinline preload="none"
                    style="position:absolute;width:56.25%;left:21.875%;top:50%;
                           transform:translateY(-50%) rotate(-90deg);transform-origin:center center;">
               <source src="/drone-estate.mp4" type="video/mp4">
@@ -319,7 +333,7 @@
   </section>
 
   <!-- DISCOVER THE ESTATE -->
-  <section class="discover">
+  <section class="discover" id="amenities">
     <div class="discover-head">
       <span class="section-label">The Estate</span>
       <h2>Discover Riad Mayo</h2>
@@ -327,52 +341,53 @@
     </div>
     <div class="discover-grid">
       <div class="d-card">
-        <div class="d-card-img"><img src="https://iwzpn3cjaz6ya.ok.kimi.link/DSCF3346.jpg" alt="The Riad House"></div>
+        <div class="d-card-img"><img loading="lazy" src="/DSCF3346-web.jpg" alt="The Riad House"></div>
         <div class="d-card-body">
           <h3>The Riad House</h3>
           <p>A <strong><em>historic Moroccan residence</em></strong> dating to the <strong><em>1930s</em></strong>, authentically preserved and generously proportioned. The Riad features <strong><em>4 ensuite bedrooms</em></strong>, two rooftop terraces with sweeping <strong><em>360° views</em></strong>, and a collection of traditional communal spaces — accommodating <strong><em>12–15 guests</em></strong> across approximately <strong><em>600 m²</em></strong>.</p>
-          <img src="/riad-house-sketch.png" alt="Riad House Sketch" style="display:block; width:90%; max-width:320px; margin:1.2rem auto 0; filter:invert(1); mix-blend-mode:multiply;">
+          <img loading="lazy" src="/riad-house-sketch-web.jpg" alt="Riad House Sketch" style="display:block; width:90%; max-width:320px; margin:1.2rem auto 0; filter:invert(1); mix-blend-mode:multiply;">
           <a href="rooms.html" class="btn-outline-terracotta">Explore the Riad</a>
         </div>
       </div>
       <div class="d-card">
-        <div class="d-card-img"><img src="https://iwzpn3cjaz6ya.ok.kimi.link/bungalow-exterior.png" alt="The Bungalows"></div>
+        <div class="d-card-img"><img loading="lazy" src="/bungalow-exterior-web.jpg" alt="The Bungalows"></div>
         <div class="d-card-body">
           <h3>The Bungalows</h3>
           <p><strong><em>Four private ensuite bungalows</em></strong> set within lush greenery. Each <strong><em>34 m²</em></strong> retreat sleeps up to <strong><em>3 guests</em></strong> and features a <strong><em>rooftop terrace</em></strong> and <strong><em>chimney</em></strong> — secluded, self-contained, and serene.</p>
-          <img src="/bungalow-sketch.webp" alt="Bungalow Sketch" style="display:block; width:100%; max-width:420px; margin:1rem auto 0; filter:invert(1); mix-blend-mode:multiply;">
+          <img loading="lazy" src="/bungalow-sketch.webp" alt="Bungalow Sketch" style="display:block; width:100%; max-width:420px; margin:1rem auto 0; filter:invert(1); mix-blend-mode:multiply;">
+          <a href="bungalows.html" class="btn-outline-terracotta">Explore the Bungalows</a>
         </div>
       </div>
       <div class="d-card">
-        <div class="d-card-img"><img src="/gardens-main-picture.png" alt="The Gardens"></div>
+        <div class="d-card-img"><img loading="lazy" src="/gardens-main-picture-web.jpg" alt="The Gardens"></div>
         <div class="d-card-body">
           <h3>The Gardens</h3>
           <p>Embraced by a <strong><em>centuries-old olive grove</em></strong>, the estate's <strong><em>5 hectares</em></strong> unfold into distinct spaces for <strong><em>gathering</em></strong>, <strong><em>unwinding</em></strong>, and immersing in the natural beauty of the <strong><em>Ourika Valley</em></strong>.</p>
-          <img src="/gardens-sketch-v5.png" alt="Gardens Sketch" style="display:block; width:100%; max-width:420px; margin:1rem auto 0; mix-blend-mode:multiply;">
+          <img loading="lazy" src="/gardens-sketch-v5-web.png" alt="Gardens Sketch" style="display:block; width:100%; max-width:420px; margin:1rem auto 0; mix-blend-mode:multiply;">
         </div>
       </div>
       <div class="d-card">
-        <div class="d-card-img"><img src="/pool-photo.png" alt="The Pool" style="object-fit:cover;object-position:center;"></div>
+        <div class="d-card-img"><img loading="lazy" src="/pool-photo-web.jpg" alt="The Pool" style="object-fit:cover;object-position:center;"></div>
         <div class="d-card-body">
           <h3>The Pool</h3>
           <p>Reached through a <strong><em>connecting patio from the Riad</em></strong>, the estate pool stretches <strong><em>15m × 7m</em></strong> beneath open sky and swaying palms — divided into a children's area and a deeper adult pool, lined with <em>cabanas</em>, <em>sun loungers</em>, and shaded retreats.</p>
-          <img src="/pool-sketch.png" alt="Pool Sketch" style="display:block; width:100%; max-width:420px; margin:1rem auto 0; mix-blend-mode:multiply;">
+          <img loading="lazy" src="/pool-sketch-web.png" alt="Pool Sketch" style="display:block; width:100%; max-width:420px; margin:1rem auto 0; mix-blend-mode:multiply;">
         </div>
       </div>
       <div class="d-card">
-        <div class="d-card-img"><img src="/bird-sanctuary.png" alt="The Bird Sanctuary"></div>
+        <div class="d-card-img"><img loading="lazy" src="/bird-sanctuary-web.jpg" alt="The Bird Sanctuary"></div>
         <div class="d-card-body">
           <h3>The Bird Sanctuary</h3>
           <p>Tucked within the gardens, the estate's bird sanctuary is home to <strong><em>peacocks</em></strong> and an assortment of resident birds — a small, much-loved part of daily life at Riad Mayo.</p>
-          <img src="/bird-sanctuary-sketch.png" alt="Bird Sanctuary sketch" style="width:100%;max-width:420px;display:block;margin:1rem auto 0;mix-blend-mode:multiply;">
+          <img loading="lazy" src="/bird-sanctuary-sketch-web.png" alt="Bird Sanctuary sketch" style="width:100%;max-width:420px;display:block;margin:1rem auto 0;mix-blend-mode:multiply;">
         </div>
       </div>
       <div class="d-card">
-        <div class="d-card-img"><img src="/activities-court.jpg" alt="Activities" style="object-fit:cover;object-position:center;"></div>
+        <div class="d-card-img"><img loading="lazy" src="/activities-court.jpg" alt="Activities" style="object-fit:cover;object-position:center;"></div>
         <div class="d-card-body">
           <h3>Activities</h3>
           <p>Throughout the estate, dedicated spaces invite guests to play, gather and spend time outdoors — from <strong><em>pickleball</em></strong> and <strong><em>basketball</em></strong> to <em>table tennis</em>, <em>pool table</em>, and relaxed garden activities.</p>
-          <img src="/activities-sketch.png" alt="Activities sketch" style="width:100%;max-width:420px;display:block;margin:1rem auto 0;mix-blend-mode:multiply;">
+          <img loading="lazy" src="/activities-sketch-web.png" alt="Activities sketch" style="width:100%;max-width:420px;display:block;margin:1rem auto 0;mix-blend-mode:multiply;">
         </div>
       </div>
     </div>
@@ -381,21 +396,21 @@
   <!-- PREVIEW TILES -->
   <div class="preview-strip">
     <a href="rooms.html" class="preview-tile">
-      <img src="spaces/s-reception-1.png" alt="The Riad">
+      <img loading="lazy" src="spaces/s-reception-1-web.jpg" alt="The Riad">
       <div class="preview-tile-label">
         <h3>The Riad</h3>
         <p>Four distinct bedrooms</p>
       </div>
     </a>
     <a href="dining.html" class="preview-tile">
-      <img src="https://iwzpn3cjaz6ya.ok.kimi.link/garden-pergola-dinner.jpg" alt="Dining">
+      <img loading="lazy" src="/garden-pergola-dinner-web.jpg" alt="Dining">
       <div class="preview-tile-label">
         <h3>Dining</h3>
         <p>Authentic Moroccan cuisine</p>
       </div>
     </a>
     <a href="events.html" class="preview-tile">
-      <img src="/events-main.jpg" alt="Events">
+      <img loading="lazy" src="/events-main.jpg" alt="Events">
       <div class="preview-tile-label">
         <h3>Events</h3>
         <p>Weddings &amp; celebrations</p>
@@ -413,7 +428,7 @@
   <footer>
     <div class="footer-grid">
       <div class="footer-brand">
-        <img src="https://iwzpn3cjaz6ya.ok.kimi.link/logo.png" alt="Riad Mayo">
+        <img loading="lazy" src="/logo.png" alt="Riad Mayo">
         <p>A Privatized and Secured 5 Hectare Estate.<br>45 minutes from the heart of Marrakesh city.</p>
       </div>
       <div class="footer-col">
@@ -434,7 +449,9 @@
       </div>
       <div class="footer-col">
         <h4>Information</h4>
-        <a href="index.html">Amenities</a>
+        <a href="index.html#amenities">Amenities</a>
+        <a href="/menu/">Our Menu</a>
+        <a href="contact.html">Contact</a>
         <a href="services.html">Services</a>
         <a href="about.html">Initiatives</a>
       </div>
@@ -445,7 +462,7 @@
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
           @riadmayo
         </a>
-        <a href="#">Sidi Abdallah Ghiat,<br>Ourika Valley, Morocco</a>
+        <a href="https://www.google.com/maps?cid=5942578658053490496" target="_blank" rel="noopener noreferrer">Sidi Abdallah Ghiat,<br>Ourika Valley, Morocco</a>
       </div>
     </div>
     <div class="footer-bottom">
@@ -561,6 +578,18 @@
       el.style.display = 'none';
     });
   });
+})();
+</script>
+<script>
+/* start background videos only once they are about to be seen, so the page loads quickly */
+(function () {
+  var v = document.querySelectorAll('video[data-autoplay]');
+  function go(el) { var p = el.play(); if (p) p.catch(function () {}); }
+  if (!('IntersectionObserver' in window)) { [].forEach.call(v, go); return; }
+  var io = new IntersectionObserver(function (es) {
+    es.forEach(function (e) { if (e.isIntersecting) go(e.target); else e.target.pause(); });
+  }, { rootMargin: '150px' });
+  [].forEach.call(v, function (el) { io.observe(el); });
 })();
 </script>
 </body>

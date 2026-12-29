@@ -57,6 +57,18 @@ header .keywarn { margin:4px auto 0; max-width:520px; color:var(--muted); font-s
   <!-- Search and sharing -->
   <meta name="description" content="The full menu at Riad Mayo &amp; Bungalows near Marrakech. Moroccan tajines, breakfast, salads, pizzas, pastas and Asian dishes, with produce from our own garden.">
   <link rel="canonical" href="https://riadmayo.com/menu/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://riadmayo.com/"},
+    {"@type": "ListItem", "position": 2, "name": "Dining", "item": "https://riadmayo.com/dining"},
+    {"@type": "ListItem", "position": 3, "name": "Our Menu", "item": "https://riadmayo.com/menu/"}
+  ]
+}
+</script>
+
   <link rel="icon" href="/favicon.ico" sizes="48x48">
   <link rel="icon" type="image/png" href="/favicon-192.png" sizes="192x192">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -71,7 +83,7 @@ header .keywarn { margin:4px auto 0; max-width:520px; color:var(--muted); font-s
 <body>
 
 <header>
-  <img class="logo" src="images/riad-mayo-logo.png" width="650" height="300" alt="Riad Mayo: cypress trees, an olive tree and ploughed fields">
+  <a href="/" aria-label="Riad Mayo &amp; Bungalows home"><img class="logo" src="images/riad-mayo-logo.png" width="650" height="300" alt="Riad Mayo: cypress trees, an olive tree and ploughed fields"></a>
   <h1>Our Menu</h1>
   <p class="sub">RIAD MAYO</p>
   <p class="ord">Please place a la carte orders 2 to 6 hours in advance, depending on the number of guests, as everything is freshly made.</p>
@@ -543,6 +555,7 @@ header .keywarn { margin:4px auto 0; max-width:520px; color:var(--muted); font-s
 </main>
 
 <footer>
+  <p class="site"><a href="/">Riad Mayo &amp; Bungalows</a> &nbsp;&middot;&nbsp; <a href="/dining">Dining</a> &nbsp;&middot;&nbsp; <a href="/dining-options">Dining Options</a> &nbsp;&middot;&nbsp; <a href="/all-inclusive">All Inclusive</a> &nbsp;&middot;&nbsp; <a href="/contact">Contact</a></p>
   <p><svg class="ic key" viewBox="0 0 100 100" role="img" aria-label="vegetarian"><title>vegetarian</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M82 14C82 52 64 76 26 82 22 48 42 20 82 14Z"/><path d="M26 82C36 64 50 48 70 30"/></g></svg> vegetarian&nbsp;&nbsp;&middot;&nbsp;&nbsp;<svg class="ic key" viewBox="0 0 100 100" role="img" aria-label="vegan"><title>vegan</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M50 92V44"/><path d="M50 48C50 28 38 16 16 16 16 38 28 50 50 48Z"/><path d="M50 62C50 44 62 32 84 32 84 54 72 64 50 62Z"/></g></svg> vegan&nbsp;&nbsp;&middot;&nbsp;&nbsp;<svg class="ic key" viewBox="0 0 100 100" role="img" aria-label="no gluten ingredients"><title>no gluten ingredients</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M50 90V34"/><path d="M50 48C38 48 30 40 30 26 44 26 50 34 50 48Z"/><path d="M50 48C62 48 70 40 70 26 56 26 50 34 50 48Z"/><path d="M50 70C38 70 30 62 30 48 44 48 50 56 50 70Z"/><path d="M50 70C62 70 70 62 70 48 56 48 50 56 50 70Z"/><path d="M14 92 88 12"/></g></svg> no gluten ingredients&nbsp;&nbsp;&middot;&nbsp;&nbsp;<svg class="ic key" viewBox="0 0 100 100" role="img" aria-label="contains nuts"><title>contains nuts</title><g fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M50 8C70 26 76 50 66 70 60 82 40 82 34 70 24 50 30 26 50 8Z"/></g></svg> contains nuts</p>
   <p class="warn">We are not a gluten free kitchen. Please tell us about any allergy when you order.</p>
   <p>Prices in Moroccan dirhams &nbsp;&middot;&nbsp; <a href="menu.pdf">Download the menu as a PDF</a></p>

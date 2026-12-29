@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Dining — Riad Mayo & Bungalows</title>
+  <title>Dining: Moroccan Cuisine by Chef Rabia — Riad Mayo &amp; Bungalows</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=DM+Sans:wght@300;400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css?v=4">
@@ -122,12 +122,23 @@
   <!-- Search and sharing -->
   <meta name="description" content="Moroccan, Italian and Asian-inspired cuisine by Chef Rabia, with produce from our own organic garden. À la carte, fixed menus and shared feasts.">
   <link rel="canonical" href="https://riadmayo.com/dining">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://riadmayo.com/"},
+    {"@type": "ListItem", "position": 2, "name": "Dining", "item": "https://riadmayo.com/dining"}
+  ]
+}
+</script>
+
   <link rel="icon" href="/favicon.ico" sizes="48x48">
   <link rel="icon" type="image/png" href="/favicon-192.png" sizes="192x192">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Riad Mayo &amp; Bungalows">
-  <meta property="og:title" content="Dining — Riad Mayo & Bungalows">
+  <meta property="og:title" content="Dining: Moroccan Cuisine by Chef Rabia — Riad Mayo &amp; Bungalows">
   <meta property="og:description" content="Moroccan, Italian and Asian-inspired cuisine by Chef Rabia, with produce from our own organic garden. À la carte, fixed menus and shared feasts.">
   <meta property="og:url" content="https://riadmayo.com/dining">
   <meta property="og:image" content="https://riadmayo.com/social-share.jpg">
@@ -137,7 +148,7 @@
 
   <!-- NAV -->
   <nav class="solid">
-    <div class="nav-logo"><a href="index.html"><img src="https://iwzpn3cjaz6ya.ok.kimi.link/logo-transparent.png" alt="Riad Mayo"></a></div>
+    <div class="nav-logo"><a href="index.html"><img src="/logo-transparent.png" alt="Riad Mayo"></a></div>
     <div class="nav-links">
       <a href="index.html">The Estate</a>
       <a href="rooms.html">The Riad</a>
@@ -198,7 +209,7 @@
 
   <!-- PAGE HERO -->
   <div class="page-hero">
-    <img src="/dining-hero.png" alt="Dining at Riad Mayo">
+    <img src="/dining-hero-web.jpg" alt="Dining at Riad Mayo">
     <div class="page-hero-overlay"></div>
     <div class="page-hero-content">
       <span class="section-label">Chef Rabia's Kitchen</span>
@@ -221,7 +232,7 @@
         <a href="/menu/" class="btn-outline" style="margin-top:0.5rem;">View Our Menu</a>
       </div>
       <div class="dining-intro-img">
-        <video autoplay loop muted playsinline>
+        <video data-autoplay loop muted playsinline preload="none">
           <source src="/hero-video.mp4" type="video/mp4">
         </video>
       </div>
@@ -263,28 +274,28 @@
     </div>
     <div class="exp-grid">
       <div class="exp-tile">
-        <div class="exp-tile-img"><img src="/dining-room-main.png" alt="Riad Dining Room"></div>
+        <div class="exp-tile-img"><img loading="lazy" src="/dining-room-main-web.jpg" alt="Riad Dining Room"></div>
         <div class="exp-tile-body">
           <h3>The Dining Room</h3>
           <p>Dine inside the Riad's ornate dining room — hand-carved cedar, lantern light, and the warmth of traditional Moroccan hospitality.</p>
         </div>
       </div>
       <div class="exp-tile">
-        <div class="exp-tile-img"><img src="https://iwzpn3cjaz6ya.ok.kimi.link/garden-pergola-dinner.jpg" alt="Pergola Dinner"></div>
+        <div class="exp-tile-img"><img loading="lazy" src="/garden-pergola-dinner-web.jpg" alt="Pergola Dinner"></div>
         <div class="exp-tile-body">
           <h3>The Grapevines</h3>
           <p>Long-table dinners beneath a candlelit pergola, surrounded by the garden's lush greenery and the sounds of the valley.</p>
         </div>
       </div>
       <div class="exp-tile">
-        <div class="exp-tile-img"><img src="/moroccan-tent-main.png" alt="Moroccan Tent"></div>
+        <div class="exp-tile-img"><img loading="lazy" src="/moroccan-tent-main-web.jpg" alt="Moroccan Tent"></div>
         <div class="exp-tile-body">
           <h3>The Moroccan Tent</h3>
           <p>For special evenings, dine in a traditional Moroccan tent surrounded by lanterns, live music, and starlit skies.</p>
         </div>
       </div>
       <div class="exp-tile">
-        <div class="exp-tile-img"><img src="/patio-main.png" alt="The Patio at Riad Mayo"></div>
+        <div class="exp-tile-img"><img loading="lazy" src="/patio-main-web.jpg" alt="The Patio at Riad Mayo"></div>
         <div class="exp-tile-body">
           <h3>The Patio</h3>
           <p>A graceful covered corridor connecting the Riad's main house to the pool and gardens beyond — set with a long communal table, lantern-lit and open to the evening air, it is an intimate space where the warmth of the house flows naturally into the life of the estate.</p>
@@ -296,7 +307,7 @@
   <!-- CHEF -->
   <div class="chef">
     <div class="chef-inner">
-      <div class="chef-img"><img src="https://iwzpn3cjaz6ya.ok.kimi.link/chef-rabia.png" alt="Chef Rabia"></div>
+      <div class="chef-img"><img loading="lazy" src="/chef-rabia-web.jpg" alt="Chef Rabia"></div>
       <div class="chef-content">
         <div class="chef-content-inner">
           <span class="section-label">Meet the Chef</span>
@@ -315,18 +326,18 @@
 
   <!-- FOOD GALLERY -->
   <div class="food-gallery">
-    <div><img src="/food-1.jpg" alt="Food"></div>
-    <div><img src="/food-2.jpg" alt="Food"></div>
-    <div><img src="/food-3.jpg" alt="Food"></div>
-    <div><img src="/food-4.jpg" alt="Food"></div>
-    <div><img src="/spaghetti.jpeg" alt="Food"></div>
+    <div><img loading="lazy" src="/food-1.jpg" alt="Food"></div>
+    <div><img loading="lazy" src="/food-2.jpg" alt="Food"></div>
+    <div><img loading="lazy" src="/food-3.jpg" alt="Food"></div>
+    <div><img loading="lazy" src="/food-4.jpg" alt="Food"></div>
+    <div><img loading="lazy" src="/spaghetti.jpeg" alt="Food"></div>
   </div>
 
   <!-- MENU PHILOSOPHY -->
   <section class="philosophy">
     <div class="philosophy-inner">
       <div class="philosophy-img">
-        <img src="/food-1.jpg" alt="Moroccan Food">
+        <img loading="lazy" src="/food-1.jpg" alt="Moroccan Food">
       </div>
       <div class="philosophy-text">
         <span class="section-label">Your Table</span>
@@ -348,7 +359,7 @@
   <footer>
     <div class="footer-grid">
       <div class="footer-brand">
-        <img src="https://iwzpn3cjaz6ya.ok.kimi.link/logo.png" alt="Riad Mayo">
+        <img loading="lazy" src="/logo.png" alt="Riad Mayo">
         <p>A Privatized and Secured 5 Hectare Estate.<br>45 minutes from the heart of Marrakesh city.</p>
       </div>
       <div class="footer-col">
@@ -369,7 +380,9 @@
       </div>
       <div class="footer-col">
         <h4>Information</h4>
-        <a href="index.html">Amenities</a>
+        <a href="index.html#amenities">Amenities</a>
+        <a href="/menu/">Our Menu</a>
+        <a href="contact.html">Contact</a>
         <a href="services.html">Services</a>
         <a href="about.html">Initiatives</a>
       </div>
@@ -380,7 +393,7 @@
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
           @riadmayo
         </a>
-        <a href="#">Sidi Abdallah Ghiat,<br>Ourika Valley, Morocco</a>
+        <a href="https://www.google.com/maps?cid=5942578658053490496" target="_blank" rel="noopener noreferrer">Sidi Abdallah Ghiat,<br>Ourika Valley, Morocco</a>
       </div>
     </div>
     <div class="footer-bottom">
@@ -490,6 +503,18 @@
       el.style.display = 'none';
     });
   });
+})();
+</script>
+<script>
+/* start background videos only once they are about to be seen, so the page loads quickly */
+(function () {
+  var v = document.querySelectorAll('video[data-autoplay]');
+  function go(el) { var p = el.play(); if (p) p.catch(function () {}); }
+  if (!('IntersectionObserver' in window)) { [].forEach.call(v, go); return; }
+  var io = new IntersectionObserver(function (es) {
+    es.forEach(function (e) { if (e.isIntersecting) go(e.target); else e.target.pause(); });
+  }, { rootMargin: '150px' });
+  [].forEach.call(v, function (el) { io.observe(el); });
 })();
 </script>
 </body>
